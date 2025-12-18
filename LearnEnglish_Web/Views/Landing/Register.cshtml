@@ -1,0 +1,21 @@
+﻿@model LearnEnglish_Web.Models.RegisterViewModel
+
+@{
+    ViewBag.Title = "Register";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="login-box">
+    <h2>Đăng ký tài khoản</h2>
+    @Html.ValidationSummary(false, "", new { style = "color:red" })
+    <form action="/Landing/Register" method="post">
+        <input type="text" name="username" placeholder="Tên đăng nhập" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="password" name="password" placeholder="Mật khẩu" required />
+        <input type="password" name="confirmPassword" placeholder="Xác nhận mật khẩu" required />
+
+        <button>Đăng ký</button>
+    </form>
+
+    <a href="@Url.Action("Index", "Landing")">Đã có tài khoản? Đăng nhập</a>
+</div>

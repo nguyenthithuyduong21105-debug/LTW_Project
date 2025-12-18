@@ -1,0 +1,73 @@
+﻿@model List<Courses>
+@{
+    ViewBag.Title = "Khóa học của tôi";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+}
+
+<h3 class="mb-4">📚 Quản lý khóa học</h3>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>Ảnh</th>
+            <th>Tên khóa học</th>
+            <th>Danh mục</th>
+            <th>Cấp độ</th>
+            <th>Giá</th>
+            <th>Trạng thái</th>
+            <th width="220">Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>
+                    <img src="@c.Thumbnail" width="80" class="rounded" />
+                </td>
+                <td>@c.CourseName</td>
+                <td>@c.CourseCategories.CategoryName</td>
+                <td>@c.Levels.LevelName</td>
+                <td>
+                    <strong>@c.Price.ToString("N0") ₫</strong>
+                </td>
+                <td>
+                    @if (c.IsActive == true )
+                    {
+                        <span class="badge bg-success">Hoạt động</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Ẩn</span>
+                    }
+                </td>
+                <td>
+                    <a class="btn btn-sm btn-info"
+                       href="@Url.Action("Details", new { id = c.CourseID })">
+                        <i class="fas fa-eye"></i>
+                    </a>
+
+                    <a class="btn btn-sm btn-warning"
+                       href="@Url.Action("Edit", new { id = c.CourseID })">
+                        <i class="fas fa-edit"></i>
+                    </a>
+
+                    <form method="post"
+                          action="@Url.Action("Delete")"
+                          style="display:inline"
+                          onsubmit="return confirm('Bạn chắc chắn muốn xóa khóa học này?');">
+                        <input type="hidden" name="id" value="@c.CourseID" />
+                        <button class="btn btn-sm btn-danger">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

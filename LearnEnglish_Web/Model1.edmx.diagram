@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="659cdde15c4c4d40a300800d443d28d7" Name="Diagram1" ZoomLevel="34">
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Blogs" Width="1.5" PointX="5.25" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.BookCategories" Width="1.5" PointX="8" PointY="29.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Books" Width="1.5" PointX="10.25" PointY="24.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.CartItems" Width="1.5" PointX="7.5" PointY="10.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Carts" Width="1.5" PointX="5.25" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.CourseCategories" Width="1.5" PointX="3" PointY="19" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.CourseDetails" Width="1.5" PointX="7.5" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Courses" Width="1.5" PointX="5.25" PointY="15.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Enrollments" Width="1.5" PointX="10.5" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Levels" Width="1.5" PointX="3" PointY="21.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Notifications" Width="1.5" PointX="5.25" PointY="21.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.OrderDetails" Width="1.5" PointX="7.5" PointY="25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Orders" Width="1.5" PointX="5.25" PointY="24.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Questions" Width="1.5" PointX="9.75" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Reviews" Width="1.5" PointX="5.25" PointY="28.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Roles" Width="1.5" PointX="0.75" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Tests" Width="1.5" PointX="7.5" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ENGLISH_WEBModel.Users" Width="1.5" PointX="3" PointY="13.125" IsExpanded="true" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Blogs__AuthorID__17F790F9" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Books__BookCateg__70DDC3D8" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Books__LevelID__71D1E811" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__CartItems__CartI__40F9A68C" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Carts__UserID__3D2915A8" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Courses__Categor__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__CourseDet__Cours__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Courses__LevelID__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Courses__Teacher__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Enrollmen__Cours__07C12930" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Tests__CourseID__66603565" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Enrollmen__UserI__06CD04F7" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Notificat__UserI__1332DBDC" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__OrderDeta__Order__02084FDA" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Orders__UserID__7C4F7684" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Questions__TestI__6B24EA82" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Reviews__UserID__0D7A0286" ManuallyRouted="false" />
+        <AssociationConnector Association="ENGLISH_WEBModel.FK__Users__RoleID__4E88ABD4" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

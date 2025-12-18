@@ -1,0 +1,30 @@
+﻿@model Orders
+
+@{
+    ViewBag.Title = "PaymentCart";
+    Layout = "~/Views/Shared/_CourseLayout.cshtml";
+}
+
+
+@{
+    ViewBag.Title = "Thanh toán";
+}
+
+<h3>Thanh toán đơn hàng #@Model.OrderID</h3>
+
+<p>
+    <strong>Tổng tiền:</strong>
+    @string.Format("{0:#,###}", Model.TotalAmount) VNĐ
+</p>
+
+<p><strong>Phương thức:</strong> @Model.PaymentMethod</p>
+
+@using (Html.BeginForm("ConfirmPaymentCart", "Order", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.Hidden("orderId", Model.OrderID)
+
+    <button type="submit" class="btn btn-success">
+        Xác nhận thanh toán
+    </button>
+}

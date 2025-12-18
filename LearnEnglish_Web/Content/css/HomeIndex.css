@@ -1,0 +1,137 @@
+﻿.card {
+	border-radius: 12px;
+}
+
+	.card:hover {
+		transform: translateY(-4px);
+		transition: 0.2s;
+	}
+
+.bg-primary {
+	border-radius: 0 0 20px 20px;
+}
+/* Màu chủ đạo: Bạn có thể thay đổi màu #007bff (Primary của Bootstrap)
+   thành màu đặc trưng cho thương hiệu của mình */
+
+/* === HIỆU ỨNG CHUNG === */
+.section-title {
+	position: relative;
+	padding-bottom: 10px;
+}
+
+	.section-title::after {
+		content: '';
+		position: absolute;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 80px; /* Độ dài của gạch chân */
+		height: 4px;
+		background-color: var(--bs-warning); /* Màu vàng nổi bật */
+		border-radius: 2px;
+	}
+
+/* === 1. HERO SECTION STYLING === */
+.hero-section {
+	/* Đảm bảo nền đủ tối */
+	background: linear-gradient(135deg, #0056b3 0%, #003366 100%); /* Giảm độ sáng của màu gốc */
+	/* background-image: url('duong_dan_hinh_nen.jpg'); */
+	background-size: cover;
+	background-position: center;
+	position: relative;
+	overflow: hidden;
+	/* Thêm một lớp phủ nhẹ để tăng độ tương phản cho chữ trắng */
+	/* Nếu bạn dùng ảnh nền, lớp phủ này sẽ giúp chữ nổi hơn */
+}
+
+/* Giữ hiệu ứng bóng đổ cho chữ để tăng độ nét */
+.text-shadow {
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Tăng độ đậm của bóng đổ */
+}
+
+
+.custom-btn-primary {
+	background-color: #ffc107;
+	border-color: #ffc107;
+	color: #212529; /* Đảm bảo chữ là màu đen đậm */
+	transition: all 0.3s ease;
+	/* Thêm shadow để làm nút nổi khỏi nền Hero */
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+	.custom-btn-primary:hover {
+		background-color: #e0a800; /* Màu vàng đậm hơn khi hover */
+		border-color: #e0a800;
+		transform: translateY(-2px);
+		box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+	}
+
+
+.custom-btn-secondary {
+	border: 2px solid #ffffff; /* Tăng độ dày viền */
+	color: #ffffff; /* Đảm bảo chữ là trắng */
+	transition: all 0.3s ease;
+}
+
+	.custom-btn-secondary:hover {
+		background-color: rgba(255, 255, 255, 0.2); /* Thêm background mờ khi hover */
+		border-color: #fff;
+		box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+	}
+/* === 2. COURSE CARD STYLING === */
+.course-card {
+	border: none;
+	border-radius: 12px; /* Bo tròn hơn */
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); /* Shadow nhẹ, hiện đại */
+	transition: all 0.3s ease;
+	overflow: hidden;
+}
+
+	.course-card:hover {
+		box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Shadow lớn hơn khi hover */
+		transform: translateY(-5px); /* Hiệu ứng nhấc lên */
+	}
+
+/* container cho ảnh để dễ dàng quản lý border radius */
+.course-img-container {
+	height: 220px;
+	overflow: hidden;
+}
+
+.course-thumbnail {
+	height: 100%;
+	width: 100%;
+	object-fit: cover;
+	border-top-left-radius: 12px;
+	border-top-right-radius: 12px;
+	transition: transform 0.5s ease;
+}
+/* Hiệu ứng zoom nhẹ cho ảnh khi hover */
+.course-card:hover .course-thumbnail {
+	transform: scale(1.05);
+}
+
+.custom-btn-detail {
+	border-radius: 50px; /* Nút bo tròn */
+}
+
+.custom-btn-viewall {
+	border-radius: 50px;
+}
+
+/* === 3. BOOK SECTION STYLING === */
+.book-section-bg {
+	/* Background màu nhạt để tách biệt section */
+	background-color: #f8f9fa; /* Màu light gray của Bootstrap */
+}
+
+.book-card {
+	border-radius: 12px;
+	border: 1px solid #dee2e6; /* Border rõ ràng hơn */
+	transition: all 0.3s ease;
+}
+
+	.book-card:hover {
+		border-color: var(--bs-primary); /* Đổi màu border khi hover */
+		box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+	}

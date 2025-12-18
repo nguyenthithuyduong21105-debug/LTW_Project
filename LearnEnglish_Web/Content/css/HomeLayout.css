@@ -1,0 +1,140 @@
+﻿/* Sử dụng lại các CSS đã có từ trước */
+body {
+	background: linear-gradient(180deg, #f1f5f9, #ffffff);
+	font-family: "Segoe UI", Arial, sans-serif;
+	color: #1e293b;
+}
+
+/* === NAVBAR === */
+.navbar-custom {
+	background: #ffffff;
+	box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+	/* Bỏ border-bottom để Navbar trông nhẹ nhàng hơn, dùng box-shadow */
+}
+
+/* LOGO */
+.logo {
+	font-size: 26px;
+	font-weight: 800; /* Dày hơn */
+	letter-spacing: 0px;
+	color: #1e293b !important; /* Đảm bảo màu logo đậm */
+}
+
+	.logo i {
+		color: #2563eb; /* Icon màu Primary */
+		margin-right: 8px;
+	}
+
+/* NAV LINKS */
+.navbar-custom .nav-link {
+	color: #1e293b;
+	font-weight: 500; /* Giảm độ đậm nhẹ cho dễ đọc */
+	margin-right: 15px;
+	padding: 10px 12px !important;
+	position: relative;
+	transition: color 0.3s ease;
+}
+
+	.navbar-custom .nav-link::after {
+		content: "";
+		position: absolute;
+		left: 50%; /* Bắt đầu từ giữa */
+		transform: translateX(-50%);
+		bottom: 0px;
+		width: 0;
+		height: 3px;
+		background: #2563eb; /* Dùng màu phẳng Primary */
+		transition: 0.3s;
+	}
+
+	.navbar-custom .nav-link:hover::after,
+	.navbar-custom .nav-link.active::after { /* Thêm trạng thái active */
+		width: 80%;
+	}
+
+	.navbar-custom .nav-link:hover,
+	.navbar-custom .nav-link.active {
+		color: #2563eb;
+	}
+
+
+/* === DROPDOWN (NÚT PHÂN CẤP) === */
+.dropdown-menu {
+	border-radius: 8px;
+	padding: 10px 0;
+}
+
+.dropdown-item {
+	padding: 8px 20px;
+	font-size: 15px;
+	color: #1e293b;
+	transition: background-color 0.2s;
+}
+
+	.dropdown-item:hover {
+		background-color: #e0f2fe; /* Màu xanh nhạt */
+		color: #2563eb;
+	}
+
+.dropdown-header {
+	font-size: 13px;
+	color: #7c3aed; /* Màu Tím/Secondary */
+	text-transform: uppercase;
+	font-weight: 700;
+	margin-top: 10px;
+}
+
+/* === NÚT ĐĂNG KÝ (CUSTOM) === */
+.btn-login-custom {
+	background: linear-gradient(90deg, #2563eb, #7c3aed);
+	border: none;
+	color: #fff;
+	font-weight: 600;
+	padding: 7px 18px;
+	border-radius: 25px; /* Bo tròn mạnh hơn */
+	transition: 0.3s;
+}
+
+	.btn-login-custom:hover {
+		background: linear-gradient(90deg, #1e40af, #6d28d9);
+		transform: translateY(-1px);
+		box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+	}
+
+/* === FOOTER (TINH CHỈNH THÊM) === */
+.footer {
+	background: linear-gradient(90deg, #1e40af, #6d28d9);
+	color: #e5e7eb;
+	padding: 60px 0 20px; /* Tăng padding trên */
+	margin-top: 70px;
+}
+
+	.footer h5 {
+		position: relative;
+		padding-bottom: 10px;
+	}
+
+		.footer h5::after {
+			content: '';
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 40px;
+			height: 3px;
+			background-color: #ffc107; /* Gạch chân màu vàng nổi bật */
+			border-radius: 2px;
+		}
+
+.footer-links a:hover {
+	color: #ffc107; /* Màu vàng khi hover */
+	text-decoration: none;
+}
+
+.social-icons a {
+	transition: transform 0.2s ease;
+}
+
+	.social-icons a:hover {
+		transform: scale(1.1);
+		color: #ffc107 !important;
+	}

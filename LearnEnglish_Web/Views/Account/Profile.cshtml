@@ -1,0 +1,60 @@
+﻿@model LearnEnglish_Web.Models.UserProfileVM
+
+@{
+    ViewBag.Title = "Thông tin tài khoản";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml"; // hoặc layout bạn dùng
+}
+
+<div class="container my-4">
+    <div class="mb-3">
+        <a href="javascript:history.back()"
+           class="text-decoration-none text-muted d-inline-flex align-items-center">
+            <i class="fa fa-arrow-left me-2"></i> Quay lại
+        </a>
+    </div>
+    <h2 class="mb-4">Thông tin tài khoản</h2>
+
+    <div class="row">
+        <div class="col-md-3">
+            <img src="@Url.Content(Model.Avatar ?? "~/Content/images/default-avatar.png")"
+                 class="img-fluid rounded-circle shadow" alt="Avatar">
+        </div>
+
+        <div class="col-md-9">
+            <table class="table table-borderless">
+                <tr>
+                    <th>Họ và tên:</th>
+                    <td>@Model.FullName</td>
+                </tr>
+                <tr>
+                    <th>Username:</th>
+                    <td>@Model.Username</td>
+                </tr>
+                <tr>
+                    <th>Email:</th>
+                    <td>@Model.Email</td>
+                </tr>
+                <tr>
+                    <th>Điện thoại:</th>
+                    <td>@Model.Phone</td>
+                </tr>
+                <tr>
+                    <th>Ngày sinh:</th>
+                    <td>@Model.DateOfBirth?.ToString("dd/MM/yyyy")</td>
+                </tr>
+                <tr>
+                    <th>Giới tính:</th>
+                    <td>@Model.Gender</td>
+                </tr>
+                <tr>
+                    <th>Vai trò:</th>
+                    <td>@Model.RoleName</td>
+                </tr>
+            </table>
+
+            <a href="@Url.Action("EditProfile", "Account")" class="btn btn-primary">
+                Chỉnh sửa thông tin
+            </a>
+        </div>
+    </div>
+</div>

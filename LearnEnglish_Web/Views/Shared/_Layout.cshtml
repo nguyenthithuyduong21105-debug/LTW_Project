@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - English App</title>
+    <link href="~/Content/css/landing.css" rel="stylesheet" />
+    <link href="~/Content/css/HomeIndex.css" rel="stylesheet" />
+</head>
+
+<body class="landing-bg">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">EnglishApp</div>
+        <ul class="menu">
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT: nơi view con render -->
+    <main class="main-content">
+        @RenderBody()
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 - English Learning Website</p>
+    </footer>
+
+</body>
+</html>

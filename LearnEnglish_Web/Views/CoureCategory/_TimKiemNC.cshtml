@@ -1,0 +1,56 @@
+﻿@model List<CourseCategories>
+
+@using (Html.BeginForm("TimKiemSP", "Course", FormMethod.Get, new { @class = "row g-3 search-form-minimal" }))
+{
+    <div class="col-12">
+        <label class="form-label fw-bold small text-muted">Từ khóa</label>
+        <input type="text" class="form-control" name="kw" value="@Request["kw"]" placeholder="Nhập từ khóa..." />
+    </div>
+
+    <div class="col-12">
+        <label class="form-label fw-bold small text-muted">Thể loại</label>
+        <select name="chude" class="form-select">
+            <option value="">-- Tất cả --</option>
+            @foreach (var item in Model)
+            {
+                <option value="@item.CategoryID"
+                        @(Request["chude"] == item.CategoryID.ToString() ? "selected" : "")>
+                    @item.CategoryName
+                </option>
+            }
+        </select>
+    </div>
+
+    <div class="col-12 border-top pt-3">
+        <span class="form-label fw-bold small text-muted d-block mb-2">Giá</span>
+
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" name="gia" value="0-500000" id="g1" @(Request["gia"] == "0-500000" ? "checked" : "") />
+            <label class="form-check-label" for="g1">0–500.000 VNĐ</label>
+        </div>
+
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" name="gia" value="501000-1500000" id="g2" @(Request["gia"] == "501000-1500000" ? "checked" : "") />
+            <label class="form-check-label" for="g2">501.000–1.500.000 VNĐ</label>
+        </div>
+
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" name="gia" value="1501000-4000000" id="g3" @(Request["gia"] == "1501000-4000000" ? "checked" : "") />
+            <label class="form-check-label" for="g3">1.501.000–4.000.000 VNĐ</label>
+        </div>
+
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" name="gia" value=">4000000" id="g4" @(Request["gia"] == ">4000000" ? "checked" : "") />
+            <label class="form-check-label" for="g4">Lớn hơn 4.000.000 VNĐ</label>
+        </div>
+    </div>
+
+    <div class="col-12 mt-4 d-flex justify-content-start">
+        <button type="submit" class="btn btn-primary btn-search-minimal me-2">
+            <i class="fas fa-search me-1"></i> Tìm kiếm
+        </button>
+        <a href="@Url.Action("Index", "Course")" class="btn btn-outline-secondary btn-clear-minimal">
+            Xóa bộ lọc
+        </a>
+    </div>
+}

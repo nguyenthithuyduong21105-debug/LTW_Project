@@ -1,0 +1,19 @@
+﻿@model Courses
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml";
+}
+
+<h3>📘 @Model.CourseName</h3>
+
+<p>@Model.Description</p>
+
+<ul class="list-group mb-3">
+    <li class="list-group-item"><strong>Danh mục:</strong> @Model.CourseCategories.CategoryName</li>
+    <li class="list-group-item"><strong>Cấp độ:</strong> @Model.Levels.LevelName</li>
+    <li class="list-group-item"><strong>Giá:</strong> @Model.Price.ToString("N0") ₫</li>
+    <li class="list-group-item"><strong>Thời lượng:</strong> @Model.Duration giờ</li>
+    <li class="list-group-item"><strong>Ngày tạo:</strong> @Model.CreatedAt</li>
+</ul>
+
+<a href="@Url.Action("Index")" class="btn btn-secondary">⬅ Quay lại</a>

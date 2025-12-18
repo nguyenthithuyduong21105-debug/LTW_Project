@@ -1,0 +1,74 @@
+﻿@model LearnEnglish_Web.Models.UserEditProfileVM
+
+@{
+    ViewBag.Title = "Chỉnh sửa thông tin";
+    Layout = "~/Views/Shared/_HomeLayout.cshtml"; // hoặc layout bạn dùng
+}
+
+<div class="container mt-4">
+    <h3>Chỉnh sửa thông tin cá nhân</h3>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @using (Html.BeginForm("EditProfile", "Account", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+        @Html.HiddenFor(m => m.UserID)
+
+        <div class="mb-3">
+            <label>Tên đăng nhập</label>
+            <input class="form-control" value="@Model.Username" disabled />
+        </div>
+
+        <div class="mb-3">
+            <label>Vai trò</label>
+            <input class="form-control" value="@Model.RoleName" disabled />
+        </div>
+
+        <div class="mb-3">
+            <label>Họ và tên</label>
+            @Html.TextBoxFor(m => m.FullName, new { @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.FullName, "", new { @class = "text-danger" })
+        </div>
+
+        <div class="mb-3">
+            <label>Email</label>
+            @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+        </div>
+
+        <div class="mb-3">
+            <label>Số điện thoại</label>
+            @Html.TextBoxFor(m => m.Phone, new { @class = "form-control" })
+        </div>
+
+        <div class="mb-3">
+            <label>Avatar (URL)</label>
+            @Html.TextBoxFor(m => m.Avatar, new { @class = "form-control" })
+        </div>
+
+        <div class="mb-3">
+            <label>Ngày sinh</label>
+            @Html.TextBoxFor(m => m.DateOfBirth, "{0:yyyy-MM-dd}",
+                new { @class = "form-control", type = "date" })
+        </div>
+
+        <div class="mb-3">
+            <label>Giới tính</label>
+            @Html.DropDownListFor(m => m.Gender,
+                new SelectList(new[] {
+                    new { Value = "Nam", Text = "Nam" },
+                    new { Value = "Nữ", Text = "Nữ" },
+                    new { Value = "Khác", Text = "Khác" }
+                }, "Value", "Text", Model.Gender),
+                "Chọn giới tính",
+                new { @class = "form-select" })
+        </div>
+
+        <button type="submit" class="btn btn-success">Lưu thay đổi</button>
+        <a href="@Url.Action("Profile")" class="btn btn-secondary ms-2">Hủy</a>
+    }
+</div>

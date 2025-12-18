@@ -1,0 +1,30 @@
+﻿@model Orders
+@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_CourseLayout.cshtml";
+}
+
+<div class="container my-5 text-center">
+
+    <h3 class="fw-bold mb-3">Thanh toán đơn hàng</h3>
+
+    <p>Mã đơn hàng: <strong>#@Model.OrderID</strong></p>
+    <p>
+        Tổng tiền: <strong class="text-danger">
+            @Model.TotalAmount.ToString("N0") đ
+        </strong>
+    </p>
+
+    <form action="@Url.Action("ConfirmPayment", "Order")" method="post">
+        @Html.AntiForgeryToken()
+
+        @Html.Hidden("orderId", Model.OrderID)
+        @Html.Hidden("courseId", (int)ViewBag.CourseId)
+
+        <button type="submit" class="btn btn-success btn-lg mt-3">
+            Xác nhận đã thanh toán
+        </button>
+    </form>
+
+
+</div>

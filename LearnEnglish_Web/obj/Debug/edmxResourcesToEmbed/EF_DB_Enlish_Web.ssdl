@@ -1,0 +1,1408 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="DB_Enlish_WebModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="BAI_HOC">
+    <Key>
+      <PropertyRef Name="ID_BH" />
+    </Key>
+    <Property Name="ID_BH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_BAI_HOC" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="MO_TA" Type="nvarchar(max)" />
+    <Property Name="VIDEO_URL" Type="nvarchar" MaxLength="500" />
+    <Property Name="TAI_LIEU_URL" Type="nvarchar" MaxLength="500" />
+    <Property Name="THOI_LUONG" Type="int" />
+    <Property Name="THU_TU" Type="int" />
+    <Property Name="NGAY_DANG" Type="datetime" />
+  </EntityType>
+  <EntityType Name="BAI_KIEM_TRA">
+    <Key>
+      <PropertyRef Name="ID_BKT" />
+    </Key>
+    <Property Name="ID_BKT" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_BAI_KIEM_TRA" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="MO_TA" Type="nvarchar(max)" />
+    <Property Name="THOI_GIAN_LAM_BAI" Type="int" />
+    <Property Name="SO_CAU_HOI" Type="int" />
+    <Property Name="NGAY_TAO" Type="datetime" />
+  </EntityType>
+  <EntityType Name="BAI_TAP">
+    <Key>
+      <PropertyRef Name="ID_BAI_TAP" />
+    </Key>
+    <Property Name="ID_BAI_TAP" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_BH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_BAI_TAP" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="MO_TA" Type="nvarchar(max)" />
+    <Property Name="LOAI_BAI_TAP" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="FILE_DE_BAI" Type="nvarchar" MaxLength="500" />
+    <Property Name="DEADLINE" Type="datetime" />
+    <Property Name="DIEM_TOI_DA" Type="decimal" Precision="5" Scale="2" />
+  </EntityType>
+  <EntityType Name="BAI_VIET_HUONG_DAN">
+    <Key>
+      <PropertyRef Name="ID_BV" />
+    </Key>
+    <Property Name="ID_BV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_QTV" Type="char" MaxLength="10" />
+    <Property Name="TIEU_DE" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="ANH_DAI_DIEN" Type="nvarchar" MaxLength="255" />
+    <Property Name="NGAY_DANG" Type="datetime" />
+    <Property Name="LUOT_XEM" Type="int" />
+  </EntityType>
+  <EntityType Name="BAO_CAO_GIAO_VIEN">
+    <Key>
+      <PropertyRef Name="ID_BC_GV" />
+    </Key>
+    <Property Name="ID_BC_GV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_GV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="THANG" Type="int" Nullable="false" />
+    <Property Name="NAM" Type="int" Nullable="false" />
+    <Property Name="SO_LOP_DA_DAY" Type="int" />
+    <Property Name="SO_HOC_VIEN_MOI" Type="int" />
+    <Property Name="DOANH_THU" Type="decimal" Precision="15" Scale="2" />
+    <Property Name="DIEM_DANH_GIA_TRUNG_BINH" Type="decimal" Precision="3" Scale="2" />
+    <Property Name="NGAY_TAO_BAO_CAO" Type="datetime" />
+  </EntityType>
+  <EntityType Name="BAO_CAO_HOC_TAP">
+    <Key>
+      <PropertyRef Name="ID_BAO_CAO" />
+    </Key>
+    <Property Name="ID_BAO_CAO" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="THANG" Type="int" Nullable="false" />
+    <Property Name="NAM" Type="int" Nullable="false" />
+    <Property Name="TONG_THOI_GIAN_HOC" Type="int" />
+    <Property Name="SO_BAI_HOC_HOAN_THANH" Type="int" />
+    <Property Name="SO_BAI_TAP_DA_NOP" Type="int" />
+    <Property Name="DIEM_TRUNG_BINH" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="NHAN_XET" Type="nvarchar(max)" />
+    <Property Name="NGAY_TAO_BAO_CAO" Type="datetime" />
+  </EntityType>
+  <EntityType Name="BINH_LUAN_CHU_DE">
+    <Key>
+      <PropertyRef Name="ID_BINH_LUAN" />
+    </Key>
+    <Property Name="ID_BINH_LUAN" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_CHU_DE" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" />
+    <Property Name="ID_GV" Type="char" MaxLength="10" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="NGAY_BINH_LUAN" Type="datetime" />
+    <Property Name="ID_BINH_LUAN_CHA" Type="char" MaxLength="10" />
+  </EntityType>
+  <EntityType Name="CAP_DO">
+    <Key>
+      <PropertyRef Name="ID_CD" />
+    </Key>
+    <Property Name="ID_CD" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_CAP_DO" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="MO_TA" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="CAU_HOI_THUONG_GAP">
+    <Key>
+      <PropertyRef Name="ID_CHTG" />
+    </Key>
+    <Property Name="ID_CHTG" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="CAU_HOI" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="TRA_LOI" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="THU_TU_HT" Type="int" />
+  </EntityType>
+  <EntityType Name="CAU_HOI_TRAC_NGHIEM">
+    <Key>
+      <PropertyRef Name="ID_CAU_HOI" />
+    </Key>
+    <Property Name="ID_CAU_HOI" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_BAI_TAP" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="NOI_DUNG_CAU_HOI" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="DAP_AN_A" Type="nvarchar" MaxLength="500" />
+    <Property Name="DAP_AN_B" Type="nvarchar" MaxLength="500" />
+    <Property Name="DAP_AN_C" Type="nvarchar" MaxLength="500" />
+    <Property Name="DAP_AN_D" Type="nvarchar" MaxLength="500" />
+    <Property Name="DAP_AN_DUNG" Type="nvarchar" MaxLength="1" Nullable="false" />
+    <Property Name="DIEM_CAU_HOI" Type="decimal" Precision="3" Scale="2" />
+  </EntityType>
+  <EntityType Name="CHAT_TRONG_LOP">
+    <Key>
+      <PropertyRef Name="ID_TIN_NHAN" />
+    </Key>
+    <Property Name="ID_TIN_NHAN" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_LOP" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_GUI" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="LOAI_NGUOI_GUI" Type="nvarchar" MaxLength="10" Nullable="false" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="THOI_GIAN_GUI" Type="datetime" />
+  </EntityType>
+  <EntityType Name="CHI_TIET_DH_KHOAHOC">
+    <Key>
+      <PropertyRef Name="ID_CTDH" />
+    </Key>
+    <Property Name="ID_CTDH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_DH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="DON_GIA" Type="decimal" Precision="12" Scale="2" Nullable="false" />
+  </EntityType>
+  <EntityType Name="CHI_TIET_DH_SACH">
+    <Key>
+      <PropertyRef Name="ID_CTDH" />
+    </Key>
+    <Property Name="ID_CTDH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_DH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_SACH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="SO_LUONG" Type="int" Nullable="false" />
+    <Property Name="DON_GIA" Type="decimal" Precision="12" Scale="2" Nullable="false" />
+    <Property Name="THANH_TIEN" Type="decimal" Precision="23" Scale="2" StoreGeneratedPattern="Computed" />
+  </EntityType>
+  <EntityType Name="CHI_TIET_LO_TRINH">
+    <Key>
+      <PropertyRef Name="ID_CT_LO_TRINH" />
+    </Key>
+    <Property Name="ID_CT_LO_TRINH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_LO_TRINH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="THU_TU" Type="int" Nullable="false" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+    <Property Name="NGAY_HOAN_THANH" Type="date" />
+  </EntityType>
+  <EntityType Name="CHU_DE_THAO_LUAN">
+    <Key>
+      <PropertyRef Name="ID_CHU_DE" />
+    </Key>
+    <Property Name="ID_CHU_DE" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_DIEN_DAN" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TIEU_DE" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="NGAY_TAO" Type="datetime" />
+    <Property Name="LUOT_XEM" Type="int" />
+    <Property Name="LUOT_BINH_LUAN" Type="int" />
+  </EntityType>
+  <EntityType Name="DANG_KY_KHOA_HOC">
+    <Key>
+      <PropertyRef Name="ID_DK" />
+    </Key>
+    <Property Name="ID_DK" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="NGAY_DANG_KY" Type="datetime" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+    <Property Name="DIEM_SO" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="NGAY_HOAN_THANH" Type="datetime" />
+  </EntityType>
+  <EntityType Name="DANH_GIA_KHOAHOC">
+    <Key>
+      <PropertyRef Name="ID_DG" />
+    </Key>
+    <Property Name="ID_DG" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="SO_SAO" Type="tinyint" Nullable="false" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" />
+    <Property Name="NGAY_DANH_GIA" Type="datetime" />
+  </EntityType>
+  <EntityType Name="DANH_GIA_SACH">
+    <Key>
+      <PropertyRef Name="ID_DG" />
+    </Key>
+    <Property Name="ID_DG" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_SACH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="SO_SAO" Type="tinyint" Nullable="false" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" />
+    <Property Name="NGAY_DANH_GIA" Type="datetime" />
+  </EntityType>
+  <EntityType Name="DANH_MUC_SACH">
+    <Key>
+      <PropertyRef Name="ID_DM_SACH" />
+    </Key>
+    <Property Name="ID_DM_SACH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_DM" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="ID_DM_CHA" Type="char" MaxLength="10" />
+  </EntityType>
+  <EntityType Name="DIEM_TICH_LUY">
+    <Key>
+      <PropertyRef Name="ID_DIEM" />
+    </Key>
+    <Property Name="ID_DIEM" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="SO_DIEM_HIEN_CO" Type="int" />
+    <Property Name="SO_DIEM_DA_SU_DUNG" Type="int" />
+    <Property Name="TONG_DIEM_TICH_LUY" Type="int" />
+    <Property Name="HANG_THANH_VIEN" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAY_CAP_NHAT" Type="datetime" />
+  </EntityType>
+  <EntityType Name="DIEN_DAN">
+    <Key>
+      <PropertyRef Name="ID_DIEN_DAN" />
+    </Key>
+    <Property Name="ID_DIEN_DAN" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" />
+    <Property Name="TIEU_DE_DIEN_DAN" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="MO_TA" Type="nvarchar" MaxLength="500" />
+    <Property Name="NGAY_TAO" Type="datetime" />
+    <Property Name="SO_CHU_DE" Type="int" />
+  </EntityType>
+  <EntityType Name="DON_HANG">
+    <Key>
+      <PropertyRef Name="ID_DH" />
+    </Key>
+    <Property Name="ID_DH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" />
+    <Property Name="LOAI_DON" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="TONG_TIEN" Type="decimal" Precision="12" Scale="2" Nullable="false" />
+    <Property Name="PHI_SHIP" Type="decimal" Precision="12" Scale="2" />
+    <Property Name="TONG_CONG" Type="decimal" Precision="13" Scale="2" StoreGeneratedPattern="Computed" />
+    <Property Name="PHUONG_THUC_TT" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAY_DAT" Type="datetime" />
+  </EntityType>
+  <EntityType Name="GIAO_VIEN">
+    <Key>
+      <PropertyRef Name="ID_GV" />
+    </Key>
+    <Property Name="ID_GV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="HO_TEN" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="EMAIL" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="MAT_KHAU" Type="varchar" MaxLength="255" Nullable="false" />
+    <Property Name="SDT" Type="varchar" MaxLength="15" />
+    <Property Name="BANG_CAP" Type="nvarchar" MaxLength="255" />
+    <Property Name="KINH_NGHIEM" Type="int" />
+    <Property Name="GIOI_THIEU" Type="nvarchar(max)" />
+    <Property Name="AVATAR" Type="nvarchar" MaxLength="255" />
+    <Property Name="NGAY_VAO_LAM" Type="date" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="HOC_VIEN">
+    <Key>
+      <PropertyRef Name="ID_HV" />
+    </Key>
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="HO_TEN" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="EMAIL" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="MAT_KHAU" Type="varchar" MaxLength="255" Nullable="false" />
+    <Property Name="SDT" Type="varchar" MaxLength="15" />
+    <Property Name="NGAY_SINH" Type="date" />
+    <Property Name="GIOI_TINH" Type="nvarchar" MaxLength="10" />
+    <Property Name="AVATAR" Type="nvarchar" MaxLength="255" />
+    <Property Name="NGAY_DANG_KY" Type="datetime" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="KET_QUA_KIEM_TRA">
+    <Key>
+      <PropertyRef Name="ID_KQ" />
+    </Key>
+    <Property Name="ID_KQ" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_BKT" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="DIEM_SO" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="THOI_GIAN_LAM_BAI" Type="int" />
+    <Property Name="NGAY_LAM_BAI" Type="datetime" />
+  </EntityType>
+  <EntityType Name="KET_QUA_TRAC_NGHIEM">
+    <Key>
+      <PropertyRef Name="ID_KQ_CHITIET" />
+    </Key>
+    <Property Name="ID_KQ_CHITIET" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_NOP_BAI" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_CAU_HOI" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="DAP_AN_CHON" Type="nvarchar" MaxLength="1" />
+  </EntityType>
+  <EntityType Name="KHOAHOC">
+    <Key>
+      <PropertyRef Name="ID_KH" />
+    </Key>
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_CD" Type="char" MaxLength="10" />
+    <Property Name="ID_KHOI" Type="char" MaxLength="10" />
+    <Property Name="ID_GV" Type="char" MaxLength="10" />
+    <Property Name="TEN_KHOA_HOC" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="MO_TA_NGAN" Type="nvarchar" MaxLength="500" />
+    <Property Name="MO_TA_CHI_TIET" Type="nvarchar(max)" />
+    <Property Name="HINH_ANH" Type="nvarchar" MaxLength="255" />
+    <Property Name="GIA_TIEN" Type="decimal" Precision="12" Scale="2" Nullable="false" />
+    <Property Name="GIA_KHUYEN_MAI" Type="decimal" Precision="12" Scale="2" />
+    <Property Name="THOI_LUONG" Type="int" />
+    <Property Name="SO_BAI_HOC" Type="int" />
+    <Property Name="SO_LUONG_HOC_VIEN" Type="int" />
+    <Property Name="NGAY_TAO" Type="datetime" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="KHOI_HOC">
+    <Key>
+      <PropertyRef Name="ID_KHOI" />
+    </Key>
+    <Property Name="ID_KHOI" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_KHOI" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="ICON" Type="nvarchar" MaxLength="255" />
+  </EntityType>
+  <EntityType Name="LICH_SU_TICH_DIEM">
+    <Key>
+      <PropertyRef Name="ID_LICH_SU" />
+    </Key>
+    <Property Name="ID_LICH_SU" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="LOAI_GIAO_DICH" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="SO_DIEM" Type="int" Nullable="false" />
+    <Property Name="MO_TA" Type="nvarchar" MaxLength="500" />
+    <Property Name="ID_DON_HANG" Type="char" MaxLength="10" />
+    <Property Name="NGAY_GIAO_DICH" Type="datetime" />
+  </EntityType>
+  <EntityType Name="LIEN_HE_TU_VAN">
+    <Key>
+      <PropertyRef Name="ID_LH" />
+    </Key>
+    <Property Name="ID_LH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" />
+    <Property Name="HO_TEN" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="EMAIL" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="SDT" Type="varchar" MaxLength="15" />
+    <Property Name="CHU_DE" Type="nvarchar" MaxLength="255" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="NGAY_GUI" Type="datetime" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="LO_TRINH_HOC_TAP">
+    <Key>
+      <PropertyRef Name="ID_LO_TRINH" />
+    </Key>
+    <Property Name="ID_LO_TRINH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_LO_TRINH" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="MUC_TIEU" Type="nvarchar" MaxLength="500" />
+    <Property Name="CAP_DO_BAT_DAU" Type="nvarchar" MaxLength="10" />
+    <Property Name="CAP_DO_MUC_TIEU" Type="nvarchar" MaxLength="10" />
+    <Property Name="THOI_GIAN_DU_KIEN" Type="int" />
+    <Property Name="NGAY_BAT_DAU" Type="date" />
+    <Property Name="NGAY_KET_THUC_DU_KIEN" Type="date" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="LOP_HOC_TRUC_TUYEN">
+    <Key>
+      <PropertyRef Name="ID_LOP" />
+    </Key>
+    <Property Name="ID_LOP" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_KH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_GV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_LOP" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="NGAY_HOC" Type="date" Nullable="false" />
+    <Property Name="GIO_BAT_DAU" Type="time" Precision="7" Nullable="false" />
+    <Property Name="GIO_KET_THUC" Type="time" Precision="7" Nullable="false" />
+    <Property Name="SO_LUONG_HV_MAX" Type="int" />
+    <Property Name="PHONG_HOC_TRUC_TUYEN" Type="nvarchar" MaxLength="100" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="MA_GIAM_GIA">
+    <Key>
+      <PropertyRef Name="ID_MA_GG" />
+    </Key>
+    <Property Name="ID_MA_GG" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="MA_GIAM_GIA" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="LOAI_AP_DUNG" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="GIA_TRI_GIAM" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="LOAI_GIAM" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="SO_LAN_SU_DUNG_TOI_DA" Type="int" />
+    <Property Name="SO_LAN_DA_SU_DUNG" Type="int" />
+    <Property Name="NGAY_BAT_DAU" Type="datetime" Nullable="false" />
+    <Property Name="NGAY_KET_THUC" Type="datetime" Nullable="false" />
+    <Property Name="GIA_TRI_DON_HANG_TOI_THIEU" Type="decimal" Precision="12" Scale="2" />
+    <Property Name="TRANG_THAI" Type="bit" />
+  </EntityType>
+  <EntityType Name="NOP_BAI_TAP">
+    <Key>
+      <PropertyRef Name="ID_NOP_BAI" />
+    </Key>
+    <Property Name="ID_NOP_BAI" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_BAI_TAP" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="FILE_BAI_LAM" Type="nvarchar" MaxLength="500" />
+    <Property Name="NOI_DUNG_BAI_LAM" Type="nvarchar(max)" />
+    <Property Name="THOI_GIAN_NOP" Type="datetime" />
+    <Property Name="DIEM" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="NHAN_XET" Type="nvarchar(max)" />
+    <Property Name="NGAY_CHAM" Type="datetime" />
+  </EntityType>
+  <EntityType Name="QUAN_TRI_VIEN">
+    <Key>
+      <PropertyRef Name="ID_QTV" />
+    </Key>
+    <Property Name="ID_QTV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="TEN_DN" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="MAT_KHAU" Type="varchar" MaxLength="255" Nullable="false" />
+    <Property Name="EMAIL" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="HO_TEN" Type="nvarchar" MaxLength="100" />
+    <Property Name="VAI_TRO" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="SACH">
+    <Key>
+      <PropertyRef Name="ID_SACH" />
+    </Key>
+    <Property Name="ID_SACH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_DM_SACH" Type="char" MaxLength="10" />
+    <Property Name="TEN_SACH" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="TAC_GIA" Type="nvarchar" MaxLength="100" />
+    <Property Name="NHA_XUAT_BAN" Type="nvarchar" MaxLength="100" />
+    <Property Name="NAM_XUAT_BAN" Type="int" />
+    <Property Name="MO_TA" Type="nvarchar(max)" />
+    <Property Name="HINH_ANH" Type="nvarchar" MaxLength="255" />
+    <Property Name="GIA_TIEN" Type="decimal" Precision="12" Scale="2" Nullable="false" />
+    <Property Name="GIA_KHUYEN_MAI" Type="decimal" Precision="12" Scale="2" />
+    <Property Name="SO_TRANG" Type="int" />
+    <Property Name="FILE_PDF" Type="nvarchar" MaxLength="500" />
+    <Property Name="NGAY_NHAP" Type="datetime" />
+    <Property Name="SO_LUONG_TON" Type="int" />
+  </EntityType>
+  <EntityType Name="TEST_DAU_VAO">
+    <Key>
+      <PropertyRef Name="ID_TEST" />
+    </Key>
+    <Property Name="ID_TEST" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="DIEM_NGHE" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="DIEM_NOI" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="DIEM_DOC" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="DIEM_VIET" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="DIEM_TONG" Type="decimal" Precision="5" Scale="2" />
+    <Property Name="CAP_DO_DANH_GIA" Type="nvarchar" MaxLength="10" />
+    <Property Name="NGAY_TEST" Type="datetime" />
+  </EntityType>
+  <EntityType Name="TIEN_DO_HOC_TAP">
+    <Key>
+      <PropertyRef Name="ID_TD" />
+    </Key>
+    <Property Name="ID_TD" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_DK" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_BH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="DA_XEM" Type="bit" />
+    <Property Name="THOI_GIAN_XEM" Type="int" />
+    <Property Name="NGAY_XEM_GAN_NHAT" Type="datetime" />
+  </EntityType>
+  <EntityType Name="THAM_GIA_LOP_HOC">
+    <Key>
+      <PropertyRef Name="ID_THAM_GIA" />
+    </Key>
+    <Property Name="ID_THAM_GIA" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_LOP" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_HV" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="THOI_GIAN_THAM_GIA" Type="datetime" />
+    <Property Name="THOI_GIAN_THOAT" Type="datetime" />
+    <Property Name="TRANG_THAI_THAM_GIA" Type="nvarchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="THANH_TOAN">
+    <Key>
+      <PropertyRef Name="ID_TT" />
+    </Key>
+    <Property Name="ID_TT" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_DH" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="MA_GD" Type="varchar" MaxLength="100" />
+    <Property Name="SO_TIEN" Type="decimal" Precision="12" Scale="2" Nullable="false" />
+    <Property Name="PHUONG_THUC" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="TRANG_THAI" Type="nvarchar" MaxLength="50" />
+    <Property Name="NGAY_TT" Type="datetime" />
+  </EntityType>
+  <EntityType Name="THONG_BAO">
+    <Key>
+      <PropertyRef Name="ID_TB" />
+    </Key>
+    <Property Name="ID_TB" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="ID_NGUOI_NHAN" Type="char" MaxLength="10" Nullable="false" />
+    <Property Name="LOAI_NGUOI_NHAN" Type="nvarchar" MaxLength="10" Nullable="false" />
+    <Property Name="TIEU_DE" Type="nvarchar" MaxLength="255" Nullable="false" />
+    <Property Name="NOI_DUNG" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="LOAI_THONG_BAO" Type="nvarchar" MaxLength="20" Nullable="false" />
+    <Property Name="LINK_LIEN_KET" Type="nvarchar" MaxLength="500" />
+    <Property Name="DA_DOC" Type="bit" />
+    <Property Name="NGAY_GUI" Type="datetime" />
+  </EntityType>
+  <Association Name="FK_BAI_HOC_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="BAI_HOC" Type="Self.BAI_HOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="BAI_HOC">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BAI_TAP_BAI_HOC">
+    <End Role="BAI_HOC" Type="Self.BAI_HOC" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="BAI_TAP" Type="Self.BAI_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BAI_HOC">
+        <PropertyRef Name="ID_BH" />
+      </Principal>
+      <Dependent Role="BAI_TAP">
+        <PropertyRef Name="ID_BH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BC_GIAO_VIEN">
+    <End Role="GIAO_VIEN" Type="Self.GIAO_VIEN" Multiplicity="1" />
+    <End Role="BAO_CAO_GIAO_VIEN" Type="Self.BAO_CAO_GIAO_VIEN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="GIAO_VIEN">
+        <PropertyRef Name="ID_GV" />
+      </Principal>
+      <Dependent Role="BAO_CAO_GIAO_VIEN">
+        <PropertyRef Name="ID_GV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BC_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="BAO_CAO_HOC_TAP" Type="Self.BAO_CAO_HOC_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="BAO_CAO_HOC_TAP">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BKT_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="BAI_KIEM_TRA" Type="Self.BAI_KIEM_TRA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="BAI_KIEM_TRA">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BL_CHA">
+    <End Role="BINH_LUAN_CHU_DE" Type="Self.BINH_LUAN_CHU_DE" Multiplicity="0..1" />
+    <End Role="BINH_LUAN_CHU_DE1" Type="Self.BINH_LUAN_CHU_DE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BINH_LUAN_CHU_DE">
+        <PropertyRef Name="ID_BINH_LUAN" />
+      </Principal>
+      <Dependent Role="BINH_LUAN_CHU_DE1">
+        <PropertyRef Name="ID_BINH_LUAN_CHA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BL_CHU_DE">
+    <End Role="CHU_DE_THAO_LUAN" Type="Self.CHU_DE_THAO_LUAN" Multiplicity="1" />
+    <End Role="BINH_LUAN_CHU_DE" Type="Self.BINH_LUAN_CHU_DE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CHU_DE_THAO_LUAN">
+        <PropertyRef Name="ID_CHU_DE" />
+      </Principal>
+      <Dependent Role="BINH_LUAN_CHU_DE">
+        <PropertyRef Name="ID_CHU_DE" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BL_GIAO_VIEN">
+    <End Role="GIAO_VIEN" Type="Self.GIAO_VIEN" Multiplicity="0..1" />
+    <End Role="BINH_LUAN_CHU_DE" Type="Self.BINH_LUAN_CHU_DE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="GIAO_VIEN">
+        <PropertyRef Name="ID_GV" />
+      </Principal>
+      <Dependent Role="BINH_LUAN_CHU_DE">
+        <PropertyRef Name="ID_GV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BL_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="0..1" />
+    <End Role="BINH_LUAN_CHU_DE" Type="Self.BINH_LUAN_CHU_DE" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="BINH_LUAN_CHU_DE">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BV_QUAN_TRI_VIEN">
+    <End Role="QUAN_TRI_VIEN" Type="Self.QUAN_TRI_VIEN" Multiplicity="0..1" />
+    <End Role="BAI_VIET_HUONG_DAN" Type="Self.BAI_VIET_HUONG_DAN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="QUAN_TRI_VIEN">
+        <PropertyRef Name="ID_QTV" />
+      </Principal>
+      <Dependent Role="BAI_VIET_HUONG_DAN">
+        <PropertyRef Name="ID_QTV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CT_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1" />
+    <End Role="CHI_TIET_LO_TRINH" Type="Self.CHI_TIET_LO_TRINH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="CHI_TIET_LO_TRINH">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CT_LO_TRINH">
+    <End Role="LO_TRINH_HOC_TAP" Type="Self.LO_TRINH_HOC_TAP" Multiplicity="1" />
+    <End Role="CHI_TIET_LO_TRINH" Type="Self.CHI_TIET_LO_TRINH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LO_TRINH_HOC_TAP">
+        <PropertyRef Name="ID_LO_TRINH" />
+      </Principal>
+      <Dependent Role="CHI_TIET_LO_TRINH">
+        <PropertyRef Name="ID_LO_TRINH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CTDH_KH_DON_HANG">
+    <End Role="DON_HANG" Type="Self.DON_HANG" Multiplicity="1" />
+    <End Role="CHI_TIET_DH_KHOAHOC" Type="Self.CHI_TIET_DH_KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DON_HANG">
+        <PropertyRef Name="ID_DH" />
+      </Principal>
+      <Dependent Role="CHI_TIET_DH_KHOAHOC">
+        <PropertyRef Name="ID_DH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CTDH_KH_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1" />
+    <End Role="CHI_TIET_DH_KHOAHOC" Type="Self.CHI_TIET_DH_KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="CHI_TIET_DH_KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CTDH_SACH_DON_HANG">
+    <End Role="DON_HANG" Type="Self.DON_HANG" Multiplicity="1" />
+    <End Role="CHI_TIET_DH_SACH" Type="Self.CHI_TIET_DH_SACH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DON_HANG">
+        <PropertyRef Name="ID_DH" />
+      </Principal>
+      <Dependent Role="CHI_TIET_DH_SACH">
+        <PropertyRef Name="ID_DH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CTDH_SACH_SACH">
+    <End Role="SACH" Type="Self.SACH" Multiplicity="1" />
+    <End Role="CHI_TIET_DH_SACH" Type="Self.CHI_TIET_DH_SACH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SACH">
+        <PropertyRef Name="ID_SACH" />
+      </Principal>
+      <Dependent Role="CHI_TIET_DH_SACH">
+        <PropertyRef Name="ID_SACH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CH_BAI_TAP">
+    <End Role="BAI_TAP" Type="Self.BAI_TAP" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="CAU_HOI_TRAC_NGHIEM" Type="Self.CAU_HOI_TRAC_NGHIEM" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BAI_TAP">
+        <PropertyRef Name="ID_BAI_TAP" />
+      </Principal>
+      <Dependent Role="CAU_HOI_TRAC_NGHIEM">
+        <PropertyRef Name="ID_BAI_TAP" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CHAT_LOP">
+    <End Role="LOP_HOC_TRUC_TUYEN" Type="Self.LOP_HOC_TRUC_TUYEN" Multiplicity="1" />
+    <End Role="CHAT_TRONG_LOP" Type="Self.CHAT_TRONG_LOP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LOP_HOC_TRUC_TUYEN">
+        <PropertyRef Name="ID_LOP" />
+      </Principal>
+      <Dependent Role="CHAT_TRONG_LOP">
+        <PropertyRef Name="ID_LOP" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CHU_DE_DIEN_DAN">
+    <End Role="DIEN_DAN" Type="Self.DIEN_DAN" Multiplicity="1" />
+    <End Role="CHU_DE_THAO_LUAN" Type="Self.CHU_DE_THAO_LUAN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIEN_DAN">
+        <PropertyRef Name="ID_DIEN_DAN" />
+      </Principal>
+      <Dependent Role="CHU_DE_THAO_LUAN">
+        <PropertyRef Name="ID_DIEN_DAN" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_CHU_DE_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="CHU_DE_THAO_LUAN" Type="Self.CHU_DE_THAO_LUAN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="CHU_DE_THAO_LUAN">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DANH_MUC_SACH_CHA">
+    <End Role="DANH_MUC_SACH" Type="Self.DANH_MUC_SACH" Multiplicity="0..1" />
+    <End Role="DANH_MUC_SACH1" Type="Self.DANH_MUC_SACH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DANH_MUC_SACH">
+        <PropertyRef Name="ID_DM_SACH" />
+      </Principal>
+      <Dependent Role="DANH_MUC_SACH1">
+        <PropertyRef Name="ID_DM_CHA" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DG_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DANH_GIA_KHOAHOC" Type="Self.DANH_GIA_KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="DANH_GIA_KHOAHOC">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DG_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DANH_GIA_KHOAHOC" Type="Self.DANH_GIA_KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="DANH_GIA_KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DG_SACH">
+    <End Role="SACH" Type="Self.SACH" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DANH_GIA_SACH" Type="Self.DANH_GIA_SACH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SACH">
+        <PropertyRef Name="ID_SACH" />
+      </Principal>
+      <Dependent Role="DANH_GIA_SACH">
+        <PropertyRef Name="ID_SACH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DG_SACH_HV">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DANH_GIA_SACH" Type="Self.DANH_GIA_SACH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="DANH_GIA_SACH">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIEM_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="DIEM_TICH_LUY" Type="Self.DIEM_TICH_LUY" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="DIEM_TICH_LUY">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIEN_DAN_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="0..1" />
+    <End Role="DIEN_DAN" Type="Self.DIEN_DAN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="DIEN_DAN">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DK_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="DANG_KY_KHOA_HOC" Type="Self.DANG_KY_KHOA_HOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="DANG_KY_KHOA_HOC">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DK_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1" />
+    <End Role="DANG_KY_KHOA_HOC" Type="Self.DANG_KY_KHOA_HOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="DANG_KY_KHOA_HOC">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DON_HANG_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="0..1" />
+    <End Role="DON_HANG" Type="Self.DON_HANG" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="DON_HANG">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KQ_BKT">
+    <End Role="BAI_KIEM_TRA" Type="Self.BAI_KIEM_TRA" Multiplicity="1" />
+    <End Role="KET_QUA_KIEM_TRA" Type="Self.KET_QUA_KIEM_TRA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BAI_KIEM_TRA">
+        <PropertyRef Name="ID_BKT" />
+      </Principal>
+      <Dependent Role="KET_QUA_KIEM_TRA">
+        <PropertyRef Name="ID_BKT" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KQ_CAU_HOI">
+    <End Role="CAU_HOI_TRAC_NGHIEM" Type="Self.CAU_HOI_TRAC_NGHIEM" Multiplicity="1" />
+    <End Role="KET_QUA_TRAC_NGHIEM" Type="Self.KET_QUA_TRAC_NGHIEM" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CAU_HOI_TRAC_NGHIEM">
+        <PropertyRef Name="ID_CAU_HOI" />
+      </Principal>
+      <Dependent Role="KET_QUA_TRAC_NGHIEM">
+        <PropertyRef Name="ID_CAU_HOI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KQ_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="KET_QUA_KIEM_TRA" Type="Self.KET_QUA_KIEM_TRA" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="KET_QUA_KIEM_TRA">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KQ_NOP_BAI">
+    <End Role="NOP_BAI_TAP" Type="Self.NOP_BAI_TAP" Multiplicity="1" />
+    <End Role="KET_QUA_TRAC_NGHIEM" Type="Self.KET_QUA_TRAC_NGHIEM" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="NOP_BAI_TAP">
+        <PropertyRef Name="ID_NOP_BAI" />
+      </Principal>
+      <Dependent Role="KET_QUA_TRAC_NGHIEM">
+        <PropertyRef Name="ID_NOP_BAI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KHOAHOC_CAP_DO">
+    <End Role="CAP_DO" Type="Self.CAP_DO" Multiplicity="0..1" />
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CAP_DO">
+        <PropertyRef Name="ID_CD" />
+      </Principal>
+      <Dependent Role="KHOAHOC">
+        <PropertyRef Name="ID_CD" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KHOAHOC_GIAO_VIEN">
+    <End Role="GIAO_VIEN" Type="Self.GIAO_VIEN" Multiplicity="0..1" />
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="GIAO_VIEN">
+        <PropertyRef Name="ID_GV" />
+      </Principal>
+      <Dependent Role="KHOAHOC">
+        <PropertyRef Name="ID_GV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_KHOAHOC_KHOI_HOC">
+    <End Role="KHOI_HOC" Type="Self.KHOI_HOC" Multiplicity="0..1" />
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOI_HOC">
+        <PropertyRef Name="ID_KHOI" />
+      </Principal>
+      <Dependent Role="KHOAHOC">
+        <PropertyRef Name="ID_KHOI" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LH_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="0..1" />
+    <End Role="LIEN_HE_TU_VAN" Type="Self.LIEN_HE_TU_VAN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="LIEN_HE_TU_VAN">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LO_TRINH_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="LO_TRINH_HOC_TAP" Type="Self.LO_TRINH_HOC_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="LO_TRINH_HOC_TAP">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LOP_GIAO_VIEN">
+    <End Role="GIAO_VIEN" Type="Self.GIAO_VIEN" Multiplicity="1" />
+    <End Role="LOP_HOC_TRUC_TUYEN" Type="Self.LOP_HOC_TRUC_TUYEN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="GIAO_VIEN">
+        <PropertyRef Name="ID_GV" />
+      </Principal>
+      <Dependent Role="LOP_HOC_TRUC_TUYEN">
+        <PropertyRef Name="ID_GV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LOP_KHOAHOC">
+    <End Role="KHOAHOC" Type="Self.KHOAHOC" Multiplicity="1" />
+    <End Role="LOP_HOC_TRUC_TUYEN" Type="Self.LOP_HOC_TRUC_TUYEN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="KHOAHOC">
+        <PropertyRef Name="ID_KH" />
+      </Principal>
+      <Dependent Role="LOP_HOC_TRUC_TUYEN">
+        <PropertyRef Name="ID_KH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LS_DON_HANG">
+    <End Role="DON_HANG" Type="Self.DON_HANG" Multiplicity="0..1" />
+    <End Role="LICH_SU_TICH_DIEM" Type="Self.LICH_SU_TICH_DIEM" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DON_HANG">
+        <PropertyRef Name="ID_DH" />
+      </Principal>
+      <Dependent Role="LICH_SU_TICH_DIEM">
+        <PropertyRef Name="ID_DON_HANG" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LS_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="LICH_SU_TICH_DIEM" Type="Self.LICH_SU_TICH_DIEM" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="LICH_SU_TICH_DIEM">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_NOP_BAI_TAP">
+    <End Role="BAI_TAP" Type="Self.BAI_TAP" Multiplicity="1" />
+    <End Role="NOP_BAI_TAP" Type="Self.NOP_BAI_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BAI_TAP">
+        <PropertyRef Name="ID_BAI_TAP" />
+      </Principal>
+      <Dependent Role="NOP_BAI_TAP">
+        <PropertyRef Name="ID_BAI_TAP" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_NOP_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="NOP_BAI_TAP" Type="Self.NOP_BAI_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="NOP_BAI_TAP">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SACH_DANH_MUC">
+    <End Role="DANH_MUC_SACH" Type="Self.DANH_MUC_SACH" Multiplicity="0..1" />
+    <End Role="SACH" Type="Self.SACH" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DANH_MUC_SACH">
+        <PropertyRef Name="ID_DM_SACH" />
+      </Principal>
+      <Dependent Role="SACH">
+        <PropertyRef Name="ID_DM_SACH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TD_BAI_HOC">
+    <End Role="BAI_HOC" Type="Self.BAI_HOC" Multiplicity="1" />
+    <End Role="TIEN_DO_HOC_TAP" Type="Self.TIEN_DO_HOC_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="BAI_HOC">
+        <PropertyRef Name="ID_BH" />
+      </Principal>
+      <Dependent Role="TIEN_DO_HOC_TAP">
+        <PropertyRef Name="ID_BH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TD_DANG_KY">
+    <End Role="DANG_KY_KHOA_HOC" Type="Self.DANG_KY_KHOA_HOC" Multiplicity="1" />
+    <End Role="TIEN_DO_HOC_TAP" Type="Self.TIEN_DO_HOC_TAP" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DANG_KY_KHOA_HOC">
+        <PropertyRef Name="ID_DK" />
+      </Principal>
+      <Dependent Role="TIEN_DO_HOC_TAP">
+        <PropertyRef Name="ID_DK" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TEST_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="TEST_DAU_VAO" Type="Self.TEST_DAU_VAO" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="TEST_DAU_VAO">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TG_HOC_VIEN">
+    <End Role="HOC_VIEN" Type="Self.HOC_VIEN" Multiplicity="1" />
+    <End Role="THAM_GIA_LOP_HOC" Type="Self.THAM_GIA_LOP_HOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="HOC_VIEN">
+        <PropertyRef Name="ID_HV" />
+      </Principal>
+      <Dependent Role="THAM_GIA_LOP_HOC">
+        <PropertyRef Name="ID_HV" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_TG_LOP">
+    <End Role="LOP_HOC_TRUC_TUYEN" Type="Self.LOP_HOC_TRUC_TUYEN" Multiplicity="1" />
+    <End Role="THAM_GIA_LOP_HOC" Type="Self.THAM_GIA_LOP_HOC" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LOP_HOC_TRUC_TUYEN">
+        <PropertyRef Name="ID_LOP" />
+      </Principal>
+      <Dependent Role="THAM_GIA_LOP_HOC">
+        <PropertyRef Name="ID_LOP" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_THANH_TOAN_DON_HANG">
+    <End Role="DON_HANG" Type="Self.DON_HANG" Multiplicity="1" />
+    <End Role="THANH_TOAN" Type="Self.THANH_TOAN" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DON_HANG">
+        <PropertyRef Name="ID_DH" />
+      </Principal>
+      <Dependent Role="THANH_TOAN">
+        <PropertyRef Name="ID_DH" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="DB_Enlish_WebModelStoreContainer">
+    <EntitySet Name="BAI_HOC" EntityType="Self.BAI_HOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BAI_KIEM_TRA" EntityType="Self.BAI_KIEM_TRA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BAI_TAP" EntityType="Self.BAI_TAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BAI_VIET_HUONG_DAN" EntityType="Self.BAI_VIET_HUONG_DAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BAO_CAO_GIAO_VIEN" EntityType="Self.BAO_CAO_GIAO_VIEN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BAO_CAO_HOC_TAP" EntityType="Self.BAO_CAO_HOC_TAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BINH_LUAN_CHU_DE" EntityType="Self.BINH_LUAN_CHU_DE" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CAP_DO" EntityType="Self.CAP_DO" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CAU_HOI_THUONG_GAP" EntityType="Self.CAU_HOI_THUONG_GAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CAU_HOI_TRAC_NGHIEM" EntityType="Self.CAU_HOI_TRAC_NGHIEM" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHAT_TRONG_LOP" EntityType="Self.CHAT_TRONG_LOP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHI_TIET_DH_KHOAHOC" EntityType="Self.CHI_TIET_DH_KHOAHOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHI_TIET_DH_SACH" EntityType="Self.CHI_TIET_DH_SACH" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHI_TIET_LO_TRINH" EntityType="Self.CHI_TIET_LO_TRINH" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="CHU_DE_THAO_LUAN" EntityType="Self.CHU_DE_THAO_LUAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DANG_KY_KHOA_HOC" EntityType="Self.DANG_KY_KHOA_HOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DANH_GIA_KHOAHOC" EntityType="Self.DANH_GIA_KHOAHOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DANH_GIA_SACH" EntityType="Self.DANH_GIA_SACH" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DANH_MUC_SACH" EntityType="Self.DANH_MUC_SACH" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIEM_TICH_LUY" EntityType="Self.DIEM_TICH_LUY" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIEN_DAN" EntityType="Self.DIEN_DAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DON_HANG" EntityType="Self.DON_HANG" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="GIAO_VIEN" EntityType="Self.GIAO_VIEN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="HOC_VIEN" EntityType="Self.HOC_VIEN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KET_QUA_KIEM_TRA" EntityType="Self.KET_QUA_KIEM_TRA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KET_QUA_TRAC_NGHIEM" EntityType="Self.KET_QUA_TRAC_NGHIEM" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KHOAHOC" EntityType="Self.KHOAHOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="KHOI_HOC" EntityType="Self.KHOI_HOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LICH_SU_TICH_DIEM" EntityType="Self.LICH_SU_TICH_DIEM" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LIEN_HE_TU_VAN" EntityType="Self.LIEN_HE_TU_VAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LO_TRINH_HOC_TAP" EntityType="Self.LO_TRINH_HOC_TAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LOP_HOC_TRUC_TUYEN" EntityType="Self.LOP_HOC_TRUC_TUYEN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="MA_GIAM_GIA" EntityType="Self.MA_GIAM_GIA" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="NOP_BAI_TAP" EntityType="Self.NOP_BAI_TAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="QUAN_TRI_VIEN" EntityType="Self.QUAN_TRI_VIEN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SACH" EntityType="Self.SACH" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TEST_DAU_VAO" EntityType="Self.TEST_DAU_VAO" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TIEN_DO_HOC_TAP" EntityType="Self.TIEN_DO_HOC_TAP" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="THAM_GIA_LOP_HOC" EntityType="Self.THAM_GIA_LOP_HOC" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="THANH_TOAN" EntityType="Self.THANH_TOAN" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="THONG_BAO" EntityType="Self.THONG_BAO" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_BAI_HOC_KHOAHOC" Association="Self.FK_BAI_HOC_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="BAI_HOC" EntitySet="BAI_HOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BAI_TAP_BAI_HOC" Association="Self.FK_BAI_TAP_BAI_HOC">
+      <End Role="BAI_HOC" EntitySet="BAI_HOC" />
+      <End Role="BAI_TAP" EntitySet="BAI_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BC_GIAO_VIEN" Association="Self.FK_BC_GIAO_VIEN">
+      <End Role="GIAO_VIEN" EntitySet="GIAO_VIEN" />
+      <End Role="BAO_CAO_GIAO_VIEN" EntitySet="BAO_CAO_GIAO_VIEN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BC_HOC_VIEN" Association="Self.FK_BC_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="BAO_CAO_HOC_TAP" EntitySet="BAO_CAO_HOC_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BKT_KHOAHOC" Association="Self.FK_BKT_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="BAI_KIEM_TRA" EntitySet="BAI_KIEM_TRA" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BL_CHA" Association="Self.FK_BL_CHA">
+      <End Role="BINH_LUAN_CHU_DE" EntitySet="BINH_LUAN_CHU_DE" />
+      <End Role="BINH_LUAN_CHU_DE1" EntitySet="BINH_LUAN_CHU_DE" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BL_CHU_DE" Association="Self.FK_BL_CHU_DE">
+      <End Role="CHU_DE_THAO_LUAN" EntitySet="CHU_DE_THAO_LUAN" />
+      <End Role="BINH_LUAN_CHU_DE" EntitySet="BINH_LUAN_CHU_DE" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BL_GIAO_VIEN" Association="Self.FK_BL_GIAO_VIEN">
+      <End Role="GIAO_VIEN" EntitySet="GIAO_VIEN" />
+      <End Role="BINH_LUAN_CHU_DE" EntitySet="BINH_LUAN_CHU_DE" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BL_HOC_VIEN" Association="Self.FK_BL_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="BINH_LUAN_CHU_DE" EntitySet="BINH_LUAN_CHU_DE" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BV_QUAN_TRI_VIEN" Association="Self.FK_BV_QUAN_TRI_VIEN">
+      <End Role="QUAN_TRI_VIEN" EntitySet="QUAN_TRI_VIEN" />
+      <End Role="BAI_VIET_HUONG_DAN" EntitySet="BAI_VIET_HUONG_DAN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CT_KHOAHOC" Association="Self.FK_CT_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="CHI_TIET_LO_TRINH" EntitySet="CHI_TIET_LO_TRINH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CT_LO_TRINH" Association="Self.FK_CT_LO_TRINH">
+      <End Role="LO_TRINH_HOC_TAP" EntitySet="LO_TRINH_HOC_TAP" />
+      <End Role="CHI_TIET_LO_TRINH" EntitySet="CHI_TIET_LO_TRINH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CTDH_KH_DON_HANG" Association="Self.FK_CTDH_KH_DON_HANG">
+      <End Role="DON_HANG" EntitySet="DON_HANG" />
+      <End Role="CHI_TIET_DH_KHOAHOC" EntitySet="CHI_TIET_DH_KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CTDH_KH_KHOAHOC" Association="Self.FK_CTDH_KH_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="CHI_TIET_DH_KHOAHOC" EntitySet="CHI_TIET_DH_KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CTDH_SACH_DON_HANG" Association="Self.FK_CTDH_SACH_DON_HANG">
+      <End Role="DON_HANG" EntitySet="DON_HANG" />
+      <End Role="CHI_TIET_DH_SACH" EntitySet="CHI_TIET_DH_SACH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CTDH_SACH_SACH" Association="Self.FK_CTDH_SACH_SACH">
+      <End Role="SACH" EntitySet="SACH" />
+      <End Role="CHI_TIET_DH_SACH" EntitySet="CHI_TIET_DH_SACH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CH_BAI_TAP" Association="Self.FK_CH_BAI_TAP">
+      <End Role="BAI_TAP" EntitySet="BAI_TAP" />
+      <End Role="CAU_HOI_TRAC_NGHIEM" EntitySet="CAU_HOI_TRAC_NGHIEM" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CHAT_LOP" Association="Self.FK_CHAT_LOP">
+      <End Role="LOP_HOC_TRUC_TUYEN" EntitySet="LOP_HOC_TRUC_TUYEN" />
+      <End Role="CHAT_TRONG_LOP" EntitySet="CHAT_TRONG_LOP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CHU_DE_DIEN_DAN" Association="Self.FK_CHU_DE_DIEN_DAN">
+      <End Role="DIEN_DAN" EntitySet="DIEN_DAN" />
+      <End Role="CHU_DE_THAO_LUAN" EntitySet="CHU_DE_THAO_LUAN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_CHU_DE_HOC_VIEN" Association="Self.FK_CHU_DE_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="CHU_DE_THAO_LUAN" EntitySet="CHU_DE_THAO_LUAN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DANH_MUC_SACH_CHA" Association="Self.FK_DANH_MUC_SACH_CHA">
+      <End Role="DANH_MUC_SACH" EntitySet="DANH_MUC_SACH" />
+      <End Role="DANH_MUC_SACH1" EntitySet="DANH_MUC_SACH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DG_HOC_VIEN" Association="Self.FK_DG_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="DANH_GIA_KHOAHOC" EntitySet="DANH_GIA_KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DG_KHOAHOC" Association="Self.FK_DG_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="DANH_GIA_KHOAHOC" EntitySet="DANH_GIA_KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DG_SACH" Association="Self.FK_DG_SACH">
+      <End Role="SACH" EntitySet="SACH" />
+      <End Role="DANH_GIA_SACH" EntitySet="DANH_GIA_SACH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DG_SACH_HV" Association="Self.FK_DG_SACH_HV">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="DANH_GIA_SACH" EntitySet="DANH_GIA_SACH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIEM_HOC_VIEN" Association="Self.FK_DIEM_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="DIEM_TICH_LUY" EntitySet="DIEM_TICH_LUY" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIEN_DAN_KHOAHOC" Association="Self.FK_DIEN_DAN_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="DIEN_DAN" EntitySet="DIEN_DAN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DK_HOC_VIEN" Association="Self.FK_DK_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="DANG_KY_KHOA_HOC" EntitySet="DANG_KY_KHOA_HOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DK_KHOAHOC" Association="Self.FK_DK_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="DANG_KY_KHOA_HOC" EntitySet="DANG_KY_KHOA_HOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DON_HANG_HOC_VIEN" Association="Self.FK_DON_HANG_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="DON_HANG" EntitySet="DON_HANG" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KQ_BKT" Association="Self.FK_KQ_BKT">
+      <End Role="BAI_KIEM_TRA" EntitySet="BAI_KIEM_TRA" />
+      <End Role="KET_QUA_KIEM_TRA" EntitySet="KET_QUA_KIEM_TRA" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KQ_CAU_HOI" Association="Self.FK_KQ_CAU_HOI">
+      <End Role="CAU_HOI_TRAC_NGHIEM" EntitySet="CAU_HOI_TRAC_NGHIEM" />
+      <End Role="KET_QUA_TRAC_NGHIEM" EntitySet="KET_QUA_TRAC_NGHIEM" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KQ_HOC_VIEN" Association="Self.FK_KQ_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="KET_QUA_KIEM_TRA" EntitySet="KET_QUA_KIEM_TRA" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KQ_NOP_BAI" Association="Self.FK_KQ_NOP_BAI">
+      <End Role="NOP_BAI_TAP" EntitySet="NOP_BAI_TAP" />
+      <End Role="KET_QUA_TRAC_NGHIEM" EntitySet="KET_QUA_TRAC_NGHIEM" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KHOAHOC_CAP_DO" Association="Self.FK_KHOAHOC_CAP_DO">
+      <End Role="CAP_DO" EntitySet="CAP_DO" />
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KHOAHOC_GIAO_VIEN" Association="Self.FK_KHOAHOC_GIAO_VIEN">
+      <End Role="GIAO_VIEN" EntitySet="GIAO_VIEN" />
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_KHOAHOC_KHOI_HOC" Association="Self.FK_KHOAHOC_KHOI_HOC">
+      <End Role="KHOI_HOC" EntitySet="KHOI_HOC" />
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LH_HOC_VIEN" Association="Self.FK_LH_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="LIEN_HE_TU_VAN" EntitySet="LIEN_HE_TU_VAN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LO_TRINH_HOC_VIEN" Association="Self.FK_LO_TRINH_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="LO_TRINH_HOC_TAP" EntitySet="LO_TRINH_HOC_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LOP_GIAO_VIEN" Association="Self.FK_LOP_GIAO_VIEN">
+      <End Role="GIAO_VIEN" EntitySet="GIAO_VIEN" />
+      <End Role="LOP_HOC_TRUC_TUYEN" EntitySet="LOP_HOC_TRUC_TUYEN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LOP_KHOAHOC" Association="Self.FK_LOP_KHOAHOC">
+      <End Role="KHOAHOC" EntitySet="KHOAHOC" />
+      <End Role="LOP_HOC_TRUC_TUYEN" EntitySet="LOP_HOC_TRUC_TUYEN" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LS_DON_HANG" Association="Self.FK_LS_DON_HANG">
+      <End Role="DON_HANG" EntitySet="DON_HANG" />
+      <End Role="LICH_SU_TICH_DIEM" EntitySet="LICH_SU_TICH_DIEM" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LS_HOC_VIEN" Association="Self.FK_LS_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="LICH_SU_TICH_DIEM" EntitySet="LICH_SU_TICH_DIEM" />
+    </AssociationSet>
+    <AssociationSet Name="FK_NOP_BAI_TAP" Association="Self.FK_NOP_BAI_TAP">
+      <End Role="BAI_TAP" EntitySet="BAI_TAP" />
+      <End Role="NOP_BAI_TAP" EntitySet="NOP_BAI_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_NOP_HOC_VIEN" Association="Self.FK_NOP_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="NOP_BAI_TAP" EntitySet="NOP_BAI_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SACH_DANH_MUC" Association="Self.FK_SACH_DANH_MUC">
+      <End Role="DANH_MUC_SACH" EntitySet="DANH_MUC_SACH" />
+      <End Role="SACH" EntitySet="SACH" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TD_BAI_HOC" Association="Self.FK_TD_BAI_HOC">
+      <End Role="BAI_HOC" EntitySet="BAI_HOC" />
+      <End Role="TIEN_DO_HOC_TAP" EntitySet="TIEN_DO_HOC_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TD_DANG_KY" Association="Self.FK_TD_DANG_KY">
+      <End Role="DANG_KY_KHOA_HOC" EntitySet="DANG_KY_KHOA_HOC" />
+      <End Role="TIEN_DO_HOC_TAP" EntitySet="TIEN_DO_HOC_TAP" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TEST_HOC_VIEN" Association="Self.FK_TEST_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="TEST_DAU_VAO" EntitySet="TEST_DAU_VAO" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TG_HOC_VIEN" Association="Self.FK_TG_HOC_VIEN">
+      <End Role="HOC_VIEN" EntitySet="HOC_VIEN" />
+      <End Role="THAM_GIA_LOP_HOC" EntitySet="THAM_GIA_LOP_HOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TG_LOP" Association="Self.FK_TG_LOP">
+      <End Role="LOP_HOC_TRUC_TUYEN" EntitySet="LOP_HOC_TRUC_TUYEN" />
+      <End Role="THAM_GIA_LOP_HOC" EntitySet="THAM_GIA_LOP_HOC" />
+    </AssociationSet>
+    <AssociationSet Name="FK_THANH_TOAN_DON_HANG" Association="Self.FK_THANH_TOAN_DON_HANG">
+      <End Role="DON_HANG" EntitySet="DON_HANG" />
+      <End Role="THANH_TOAN" EntitySet="THANH_TOAN" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

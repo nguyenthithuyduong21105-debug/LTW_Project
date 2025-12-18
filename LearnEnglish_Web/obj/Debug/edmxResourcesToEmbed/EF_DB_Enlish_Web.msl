@@ -1,0 +1,560 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="DB_Enlish_WebModelStoreContainer" CdmEntityContainer="DB_Enlish_WebEntities">
+    <EntitySetMapping Name="BAI_HOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BAI_HOC">
+        <MappingFragment StoreEntitySet="BAI_HOC">
+          <ScalarProperty Name="ID_BH" ColumnName="ID_BH" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="TEN_BAI_HOC" ColumnName="TEN_BAI_HOC" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+          <ScalarProperty Name="VIDEO_URL" ColumnName="VIDEO_URL" />
+          <ScalarProperty Name="TAI_LIEU_URL" ColumnName="TAI_LIEU_URL" />
+          <ScalarProperty Name="THOI_LUONG" ColumnName="THOI_LUONG" />
+          <ScalarProperty Name="THU_TU" ColumnName="THU_TU" />
+          <ScalarProperty Name="NGAY_DANG" ColumnName="NGAY_DANG" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BAI_KIEM_TRA">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BAI_KIEM_TRA">
+        <MappingFragment StoreEntitySet="BAI_KIEM_TRA">
+          <ScalarProperty Name="ID_BKT" ColumnName="ID_BKT" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="TEN_BAI_KIEM_TRA" ColumnName="TEN_BAI_KIEM_TRA" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+          <ScalarProperty Name="THOI_GIAN_LAM_BAI" ColumnName="THOI_GIAN_LAM_BAI" />
+          <ScalarProperty Name="SO_CAU_HOI" ColumnName="SO_CAU_HOI" />
+          <ScalarProperty Name="NGAY_TAO" ColumnName="NGAY_TAO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BAI_TAP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BAI_TAP">
+        <MappingFragment StoreEntitySet="BAI_TAP">
+          <ScalarProperty Name="ID_BAI_TAP" ColumnName="ID_BAI_TAP" />
+          <ScalarProperty Name="ID_BH" ColumnName="ID_BH" />
+          <ScalarProperty Name="TEN_BAI_TAP" ColumnName="TEN_BAI_TAP" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+          <ScalarProperty Name="LOAI_BAI_TAP" ColumnName="LOAI_BAI_TAP" />
+          <ScalarProperty Name="FILE_DE_BAI" ColumnName="FILE_DE_BAI" />
+          <ScalarProperty Name="DEADLINE" ColumnName="DEADLINE" />
+          <ScalarProperty Name="DIEM_TOI_DA" ColumnName="DIEM_TOI_DA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BAI_VIET_HUONG_DAN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BAI_VIET_HUONG_DAN">
+        <MappingFragment StoreEntitySet="BAI_VIET_HUONG_DAN">
+          <ScalarProperty Name="ID_BV" ColumnName="ID_BV" />
+          <ScalarProperty Name="ID_QTV" ColumnName="ID_QTV" />
+          <ScalarProperty Name="TIEU_DE" ColumnName="TIEU_DE" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="ANH_DAI_DIEN" ColumnName="ANH_DAI_DIEN" />
+          <ScalarProperty Name="NGAY_DANG" ColumnName="NGAY_DANG" />
+          <ScalarProperty Name="LUOT_XEM" ColumnName="LUOT_XEM" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BAO_CAO_GIAO_VIEN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BAO_CAO_GIAO_VIEN">
+        <MappingFragment StoreEntitySet="BAO_CAO_GIAO_VIEN">
+          <ScalarProperty Name="ID_BC_GV" ColumnName="ID_BC_GV" />
+          <ScalarProperty Name="ID_GV" ColumnName="ID_GV" />
+          <ScalarProperty Name="THANG" ColumnName="THANG" />
+          <ScalarProperty Name="NAM" ColumnName="NAM" />
+          <ScalarProperty Name="SO_LOP_DA_DAY" ColumnName="SO_LOP_DA_DAY" />
+          <ScalarProperty Name="SO_HOC_VIEN_MOI" ColumnName="SO_HOC_VIEN_MOI" />
+          <ScalarProperty Name="DOANH_THU" ColumnName="DOANH_THU" />
+          <ScalarProperty Name="DIEM_DANH_GIA_TRUNG_BINH" ColumnName="DIEM_DANH_GIA_TRUNG_BINH" />
+          <ScalarProperty Name="NGAY_TAO_BAO_CAO" ColumnName="NGAY_TAO_BAO_CAO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BAO_CAO_HOC_TAP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BAO_CAO_HOC_TAP">
+        <MappingFragment StoreEntitySet="BAO_CAO_HOC_TAP">
+          <ScalarProperty Name="ID_BAO_CAO" ColumnName="ID_BAO_CAO" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="THANG" ColumnName="THANG" />
+          <ScalarProperty Name="NAM" ColumnName="NAM" />
+          <ScalarProperty Name="TONG_THOI_GIAN_HOC" ColumnName="TONG_THOI_GIAN_HOC" />
+          <ScalarProperty Name="SO_BAI_HOC_HOAN_THANH" ColumnName="SO_BAI_HOC_HOAN_THANH" />
+          <ScalarProperty Name="SO_BAI_TAP_DA_NOP" ColumnName="SO_BAI_TAP_DA_NOP" />
+          <ScalarProperty Name="DIEM_TRUNG_BINH" ColumnName="DIEM_TRUNG_BINH" />
+          <ScalarProperty Name="NHAN_XET" ColumnName="NHAN_XET" />
+          <ScalarProperty Name="NGAY_TAO_BAO_CAO" ColumnName="NGAY_TAO_BAO_CAO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="BINH_LUAN_CHU_DE">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.BINH_LUAN_CHU_DE">
+        <MappingFragment StoreEntitySet="BINH_LUAN_CHU_DE">
+          <ScalarProperty Name="ID_BINH_LUAN" ColumnName="ID_BINH_LUAN" />
+          <ScalarProperty Name="ID_CHU_DE" ColumnName="ID_CHU_DE" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="ID_GV" ColumnName="ID_GV" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="NGAY_BINH_LUAN" ColumnName="NGAY_BINH_LUAN" />
+          <ScalarProperty Name="ID_BINH_LUAN_CHA" ColumnName="ID_BINH_LUAN_CHA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CAP_DO">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CAP_DO">
+        <MappingFragment StoreEntitySet="CAP_DO">
+          <ScalarProperty Name="ID_CD" ColumnName="ID_CD" />
+          <ScalarProperty Name="TEN_CAP_DO" ColumnName="TEN_CAP_DO" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CAU_HOI_THUONG_GAP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CAU_HOI_THUONG_GAP">
+        <MappingFragment StoreEntitySet="CAU_HOI_THUONG_GAP">
+          <ScalarProperty Name="ID_CHTG" ColumnName="ID_CHTG" />
+          <ScalarProperty Name="CAU_HOI" ColumnName="CAU_HOI" />
+          <ScalarProperty Name="TRA_LOI" ColumnName="TRA_LOI" />
+          <ScalarProperty Name="THU_TU_HT" ColumnName="THU_TU_HT" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CAU_HOI_TRAC_NGHIEM">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CAU_HOI_TRAC_NGHIEM">
+        <MappingFragment StoreEntitySet="CAU_HOI_TRAC_NGHIEM">
+          <ScalarProperty Name="ID_CAU_HOI" ColumnName="ID_CAU_HOI" />
+          <ScalarProperty Name="ID_BAI_TAP" ColumnName="ID_BAI_TAP" />
+          <ScalarProperty Name="NOI_DUNG_CAU_HOI" ColumnName="NOI_DUNG_CAU_HOI" />
+          <ScalarProperty Name="DAP_AN_A" ColumnName="DAP_AN_A" />
+          <ScalarProperty Name="DAP_AN_B" ColumnName="DAP_AN_B" />
+          <ScalarProperty Name="DAP_AN_C" ColumnName="DAP_AN_C" />
+          <ScalarProperty Name="DAP_AN_D" ColumnName="DAP_AN_D" />
+          <ScalarProperty Name="DAP_AN_DUNG" ColumnName="DAP_AN_DUNG" />
+          <ScalarProperty Name="DIEM_CAU_HOI" ColumnName="DIEM_CAU_HOI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHAT_TRONG_LOP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CHAT_TRONG_LOP">
+        <MappingFragment StoreEntitySet="CHAT_TRONG_LOP">
+          <ScalarProperty Name="ID_TIN_NHAN" ColumnName="ID_TIN_NHAN" />
+          <ScalarProperty Name="ID_LOP" ColumnName="ID_LOP" />
+          <ScalarProperty Name="ID_GUI" ColumnName="ID_GUI" />
+          <ScalarProperty Name="LOAI_NGUOI_GUI" ColumnName="LOAI_NGUOI_GUI" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="THOI_GIAN_GUI" ColumnName="THOI_GIAN_GUI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHI_TIET_DH_KHOAHOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CHI_TIET_DH_KHOAHOC">
+        <MappingFragment StoreEntitySet="CHI_TIET_DH_KHOAHOC">
+          <ScalarProperty Name="ID_CTDH" ColumnName="ID_CTDH" />
+          <ScalarProperty Name="ID_DH" ColumnName="ID_DH" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="DON_GIA" ColumnName="DON_GIA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHI_TIET_DH_SACH">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CHI_TIET_DH_SACH">
+        <MappingFragment StoreEntitySet="CHI_TIET_DH_SACH">
+          <ScalarProperty Name="ID_CTDH" ColumnName="ID_CTDH" />
+          <ScalarProperty Name="ID_DH" ColumnName="ID_DH" />
+          <ScalarProperty Name="ID_SACH" ColumnName="ID_SACH" />
+          <ScalarProperty Name="SO_LUONG" ColumnName="SO_LUONG" />
+          <ScalarProperty Name="DON_GIA" ColumnName="DON_GIA" />
+          <ScalarProperty Name="THANH_TIEN" ColumnName="THANH_TIEN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHI_TIET_LO_TRINH">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CHI_TIET_LO_TRINH">
+        <MappingFragment StoreEntitySet="CHI_TIET_LO_TRINH">
+          <ScalarProperty Name="ID_CT_LO_TRINH" ColumnName="ID_CT_LO_TRINH" />
+          <ScalarProperty Name="ID_LO_TRINH" ColumnName="ID_LO_TRINH" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="THU_TU" ColumnName="THU_TU" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+          <ScalarProperty Name="NGAY_HOAN_THANH" ColumnName="NGAY_HOAN_THANH" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHU_DE_THAO_LUAN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.CHU_DE_THAO_LUAN">
+        <MappingFragment StoreEntitySet="CHU_DE_THAO_LUAN">
+          <ScalarProperty Name="ID_CHU_DE" ColumnName="ID_CHU_DE" />
+          <ScalarProperty Name="ID_DIEN_DAN" ColumnName="ID_DIEN_DAN" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="TIEU_DE" ColumnName="TIEU_DE" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="NGAY_TAO" ColumnName="NGAY_TAO" />
+          <ScalarProperty Name="LUOT_XEM" ColumnName="LUOT_XEM" />
+          <ScalarProperty Name="LUOT_BINH_LUAN" ColumnName="LUOT_BINH_LUAN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DANG_KY_KHOA_HOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DANG_KY_KHOA_HOC">
+        <MappingFragment StoreEntitySet="DANG_KY_KHOA_HOC">
+          <ScalarProperty Name="ID_DK" ColumnName="ID_DK" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="NGAY_DANG_KY" ColumnName="NGAY_DANG_KY" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+          <ScalarProperty Name="DIEM_SO" ColumnName="DIEM_SO" />
+          <ScalarProperty Name="NGAY_HOAN_THANH" ColumnName="NGAY_HOAN_THANH" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DANH_GIA_KHOAHOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DANH_GIA_KHOAHOC">
+        <MappingFragment StoreEntitySet="DANH_GIA_KHOAHOC">
+          <ScalarProperty Name="ID_DG" ColumnName="ID_DG" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="SO_SAO" ColumnName="SO_SAO" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="NGAY_DANH_GIA" ColumnName="NGAY_DANH_GIA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DANH_GIA_SACH">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DANH_GIA_SACH">
+        <MappingFragment StoreEntitySet="DANH_GIA_SACH">
+          <ScalarProperty Name="ID_DG" ColumnName="ID_DG" />
+          <ScalarProperty Name="ID_SACH" ColumnName="ID_SACH" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="SO_SAO" ColumnName="SO_SAO" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="NGAY_DANH_GIA" ColumnName="NGAY_DANH_GIA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DANH_MUC_SACH">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DANH_MUC_SACH">
+        <MappingFragment StoreEntitySet="DANH_MUC_SACH">
+          <ScalarProperty Name="ID_DM_SACH" ColumnName="ID_DM_SACH" />
+          <ScalarProperty Name="TEN_DM" ColumnName="TEN_DM" />
+          <ScalarProperty Name="ID_DM_CHA" ColumnName="ID_DM_CHA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIEM_TICH_LUY">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DIEM_TICH_LUY">
+        <MappingFragment StoreEntitySet="DIEM_TICH_LUY">
+          <ScalarProperty Name="ID_DIEM" ColumnName="ID_DIEM" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="SO_DIEM_HIEN_CO" ColumnName="SO_DIEM_HIEN_CO" />
+          <ScalarProperty Name="SO_DIEM_DA_SU_DUNG" ColumnName="SO_DIEM_DA_SU_DUNG" />
+          <ScalarProperty Name="TONG_DIEM_TICH_LUY" ColumnName="TONG_DIEM_TICH_LUY" />
+          <ScalarProperty Name="HANG_THANH_VIEN" ColumnName="HANG_THANH_VIEN" />
+          <ScalarProperty Name="NGAY_CAP_NHAT" ColumnName="NGAY_CAP_NHAT" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIEN_DAN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DIEN_DAN">
+        <MappingFragment StoreEntitySet="DIEN_DAN">
+          <ScalarProperty Name="ID_DIEN_DAN" ColumnName="ID_DIEN_DAN" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="TIEU_DE_DIEN_DAN" ColumnName="TIEU_DE_DIEN_DAN" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+          <ScalarProperty Name="NGAY_TAO" ColumnName="NGAY_TAO" />
+          <ScalarProperty Name="SO_CHU_DE" ColumnName="SO_CHU_DE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DON_HANG">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.DON_HANG">
+        <MappingFragment StoreEntitySet="DON_HANG">
+          <ScalarProperty Name="ID_DH" ColumnName="ID_DH" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="LOAI_DON" ColumnName="LOAI_DON" />
+          <ScalarProperty Name="TONG_TIEN" ColumnName="TONG_TIEN" />
+          <ScalarProperty Name="PHI_SHIP" ColumnName="PHI_SHIP" />
+          <ScalarProperty Name="TONG_CONG" ColumnName="TONG_CONG" />
+          <ScalarProperty Name="PHUONG_THUC_TT" ColumnName="PHUONG_THUC_TT" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+          <ScalarProperty Name="NGAY_DAT" ColumnName="NGAY_DAT" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GIAO_VIEN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.GIAO_VIEN">
+        <MappingFragment StoreEntitySet="GIAO_VIEN">
+          <ScalarProperty Name="ID_GV" ColumnName="ID_GV" />
+          <ScalarProperty Name="HO_TEN" ColumnName="HO_TEN" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="MAT_KHAU" ColumnName="MAT_KHAU" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="BANG_CAP" ColumnName="BANG_CAP" />
+          <ScalarProperty Name="KINH_NGHIEM" ColumnName="KINH_NGHIEM" />
+          <ScalarProperty Name="GIOI_THIEU" ColumnName="GIOI_THIEU" />
+          <ScalarProperty Name="AVATAR" ColumnName="AVATAR" />
+          <ScalarProperty Name="NGAY_VAO_LAM" ColumnName="NGAY_VAO_LAM" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HOC_VIEN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.HOC_VIEN">
+        <MappingFragment StoreEntitySet="HOC_VIEN">
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="HO_TEN" ColumnName="HO_TEN" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="MAT_KHAU" ColumnName="MAT_KHAU" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="NGAY_SINH" ColumnName="NGAY_SINH" />
+          <ScalarProperty Name="GIOI_TINH" ColumnName="GIOI_TINH" />
+          <ScalarProperty Name="AVATAR" ColumnName="AVATAR" />
+          <ScalarProperty Name="NGAY_DANG_KY" ColumnName="NGAY_DANG_KY" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KET_QUA_KIEM_TRA">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.KET_QUA_KIEM_TRA">
+        <MappingFragment StoreEntitySet="KET_QUA_KIEM_TRA">
+          <ScalarProperty Name="ID_KQ" ColumnName="ID_KQ" />
+          <ScalarProperty Name="ID_BKT" ColumnName="ID_BKT" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="DIEM_SO" ColumnName="DIEM_SO" />
+          <ScalarProperty Name="THOI_GIAN_LAM_BAI" ColumnName="THOI_GIAN_LAM_BAI" />
+          <ScalarProperty Name="NGAY_LAM_BAI" ColumnName="NGAY_LAM_BAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KET_QUA_TRAC_NGHIEM">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.KET_QUA_TRAC_NGHIEM">
+        <MappingFragment StoreEntitySet="KET_QUA_TRAC_NGHIEM">
+          <ScalarProperty Name="ID_KQ_CHITIET" ColumnName="ID_KQ_CHITIET" />
+          <ScalarProperty Name="ID_NOP_BAI" ColumnName="ID_NOP_BAI" />
+          <ScalarProperty Name="ID_CAU_HOI" ColumnName="ID_CAU_HOI" />
+          <ScalarProperty Name="DAP_AN_CHON" ColumnName="DAP_AN_CHON" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KHOAHOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.KHOAHOC">
+        <MappingFragment StoreEntitySet="KHOAHOC">
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="ID_CD" ColumnName="ID_CD" />
+          <ScalarProperty Name="ID_KHOI" ColumnName="ID_KHOI" />
+          <ScalarProperty Name="ID_GV" ColumnName="ID_GV" />
+          <ScalarProperty Name="TEN_KHOA_HOC" ColumnName="TEN_KHOA_HOC" />
+          <ScalarProperty Name="MO_TA_NGAN" ColumnName="MO_TA_NGAN" />
+          <ScalarProperty Name="MO_TA_CHI_TIET" ColumnName="MO_TA_CHI_TIET" />
+          <ScalarProperty Name="HINH_ANH" ColumnName="HINH_ANH" />
+          <ScalarProperty Name="GIA_TIEN" ColumnName="GIA_TIEN" />
+          <ScalarProperty Name="GIA_KHUYEN_MAI" ColumnName="GIA_KHUYEN_MAI" />
+          <ScalarProperty Name="THOI_LUONG" ColumnName="THOI_LUONG" />
+          <ScalarProperty Name="SO_BAI_HOC" ColumnName="SO_BAI_HOC" />
+          <ScalarProperty Name="SO_LUONG_HOC_VIEN" ColumnName="SO_LUONG_HOC_VIEN" />
+          <ScalarProperty Name="NGAY_TAO" ColumnName="NGAY_TAO" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KHOI_HOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.KHOI_HOC">
+        <MappingFragment StoreEntitySet="KHOI_HOC">
+          <ScalarProperty Name="ID_KHOI" ColumnName="ID_KHOI" />
+          <ScalarProperty Name="TEN_KHOI" ColumnName="TEN_KHOI" />
+          <ScalarProperty Name="ICON" ColumnName="ICON" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LICH_SU_TICH_DIEM">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.LICH_SU_TICH_DIEM">
+        <MappingFragment StoreEntitySet="LICH_SU_TICH_DIEM">
+          <ScalarProperty Name="ID_LICH_SU" ColumnName="ID_LICH_SU" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="LOAI_GIAO_DICH" ColumnName="LOAI_GIAO_DICH" />
+          <ScalarProperty Name="SO_DIEM" ColumnName="SO_DIEM" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+          <ScalarProperty Name="ID_DON_HANG" ColumnName="ID_DON_HANG" />
+          <ScalarProperty Name="NGAY_GIAO_DICH" ColumnName="NGAY_GIAO_DICH" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LIEN_HE_TU_VAN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.LIEN_HE_TU_VAN">
+        <MappingFragment StoreEntitySet="LIEN_HE_TU_VAN">
+          <ScalarProperty Name="ID_LH" ColumnName="ID_LH" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="HO_TEN" ColumnName="HO_TEN" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="CHU_DE" ColumnName="CHU_DE" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="NGAY_GUI" ColumnName="NGAY_GUI" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LO_TRINH_HOC_TAP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.LO_TRINH_HOC_TAP">
+        <MappingFragment StoreEntitySet="LO_TRINH_HOC_TAP">
+          <ScalarProperty Name="ID_LO_TRINH" ColumnName="ID_LO_TRINH" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="TEN_LO_TRINH" ColumnName="TEN_LO_TRINH" />
+          <ScalarProperty Name="MUC_TIEU" ColumnName="MUC_TIEU" />
+          <ScalarProperty Name="CAP_DO_BAT_DAU" ColumnName="CAP_DO_BAT_DAU" />
+          <ScalarProperty Name="CAP_DO_MUC_TIEU" ColumnName="CAP_DO_MUC_TIEU" />
+          <ScalarProperty Name="THOI_GIAN_DU_KIEN" ColumnName="THOI_GIAN_DU_KIEN" />
+          <ScalarProperty Name="NGAY_BAT_DAU" ColumnName="NGAY_BAT_DAU" />
+          <ScalarProperty Name="NGAY_KET_THUC_DU_KIEN" ColumnName="NGAY_KET_THUC_DU_KIEN" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LOP_HOC_TRUC_TUYEN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.LOP_HOC_TRUC_TUYEN">
+        <MappingFragment StoreEntitySet="LOP_HOC_TRUC_TUYEN">
+          <ScalarProperty Name="ID_LOP" ColumnName="ID_LOP" />
+          <ScalarProperty Name="ID_KH" ColumnName="ID_KH" />
+          <ScalarProperty Name="ID_GV" ColumnName="ID_GV" />
+          <ScalarProperty Name="TEN_LOP" ColumnName="TEN_LOP" />
+          <ScalarProperty Name="NGAY_HOC" ColumnName="NGAY_HOC" />
+          <ScalarProperty Name="GIO_BAT_DAU" ColumnName="GIO_BAT_DAU" />
+          <ScalarProperty Name="GIO_KET_THUC" ColumnName="GIO_KET_THUC" />
+          <ScalarProperty Name="SO_LUONG_HV_MAX" ColumnName="SO_LUONG_HV_MAX" />
+          <ScalarProperty Name="PHONG_HOC_TRUC_TUYEN" ColumnName="PHONG_HOC_TRUC_TUYEN" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MA_GIAM_GIA">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.MA_GIAM_GIA">
+        <MappingFragment StoreEntitySet="MA_GIAM_GIA">
+          <ScalarProperty Name="ID_MA_GG" ColumnName="ID_MA_GG" />
+          <ScalarProperty Name="MA_GIAM_GIA1" ColumnName="MA_GIAM_GIA" />
+          <ScalarProperty Name="LOAI_AP_DUNG" ColumnName="LOAI_AP_DUNG" />
+          <ScalarProperty Name="GIA_TRI_GIAM" ColumnName="GIA_TRI_GIAM" />
+          <ScalarProperty Name="LOAI_GIAM" ColumnName="LOAI_GIAM" />
+          <ScalarProperty Name="SO_LAN_SU_DUNG_TOI_DA" ColumnName="SO_LAN_SU_DUNG_TOI_DA" />
+          <ScalarProperty Name="SO_LAN_DA_SU_DUNG" ColumnName="SO_LAN_DA_SU_DUNG" />
+          <ScalarProperty Name="NGAY_BAT_DAU" ColumnName="NGAY_BAT_DAU" />
+          <ScalarProperty Name="NGAY_KET_THUC" ColumnName="NGAY_KET_THUC" />
+          <ScalarProperty Name="GIA_TRI_DON_HANG_TOI_THIEU" ColumnName="GIA_TRI_DON_HANG_TOI_THIEU" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NOP_BAI_TAP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.NOP_BAI_TAP">
+        <MappingFragment StoreEntitySet="NOP_BAI_TAP">
+          <ScalarProperty Name="ID_NOP_BAI" ColumnName="ID_NOP_BAI" />
+          <ScalarProperty Name="ID_BAI_TAP" ColumnName="ID_BAI_TAP" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="FILE_BAI_LAM" ColumnName="FILE_BAI_LAM" />
+          <ScalarProperty Name="NOI_DUNG_BAI_LAM" ColumnName="NOI_DUNG_BAI_LAM" />
+          <ScalarProperty Name="THOI_GIAN_NOP" ColumnName="THOI_GIAN_NOP" />
+          <ScalarProperty Name="DIEM" ColumnName="DIEM" />
+          <ScalarProperty Name="NHAN_XET" ColumnName="NHAN_XET" />
+          <ScalarProperty Name="NGAY_CHAM" ColumnName="NGAY_CHAM" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="QUAN_TRI_VIEN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.QUAN_TRI_VIEN">
+        <MappingFragment StoreEntitySet="QUAN_TRI_VIEN">
+          <ScalarProperty Name="ID_QTV" ColumnName="ID_QTV" />
+          <ScalarProperty Name="TEN_DN" ColumnName="TEN_DN" />
+          <ScalarProperty Name="MAT_KHAU" ColumnName="MAT_KHAU" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="HO_TEN" ColumnName="HO_TEN" />
+          <ScalarProperty Name="VAI_TRO" ColumnName="VAI_TRO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SACH">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.SACH">
+        <MappingFragment StoreEntitySet="SACH">
+          <ScalarProperty Name="ID_SACH" ColumnName="ID_SACH" />
+          <ScalarProperty Name="ID_DM_SACH" ColumnName="ID_DM_SACH" />
+          <ScalarProperty Name="TEN_SACH" ColumnName="TEN_SACH" />
+          <ScalarProperty Name="TAC_GIA" ColumnName="TAC_GIA" />
+          <ScalarProperty Name="NHA_XUAT_BAN" ColumnName="NHA_XUAT_BAN" />
+          <ScalarProperty Name="NAM_XUAT_BAN" ColumnName="NAM_XUAT_BAN" />
+          <ScalarProperty Name="MO_TA" ColumnName="MO_TA" />
+          <ScalarProperty Name="HINH_ANH" ColumnName="HINH_ANH" />
+          <ScalarProperty Name="GIA_TIEN" ColumnName="GIA_TIEN" />
+          <ScalarProperty Name="GIA_KHUYEN_MAI" ColumnName="GIA_KHUYEN_MAI" />
+          <ScalarProperty Name="SO_TRANG" ColumnName="SO_TRANG" />
+          <ScalarProperty Name="FILE_PDF" ColumnName="FILE_PDF" />
+          <ScalarProperty Name="NGAY_NHAP" ColumnName="NGAY_NHAP" />
+          <ScalarProperty Name="SO_LUONG_TON" ColumnName="SO_LUONG_TON" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TEST_DAU_VAO">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.TEST_DAU_VAO">
+        <MappingFragment StoreEntitySet="TEST_DAU_VAO">
+          <ScalarProperty Name="ID_TEST" ColumnName="ID_TEST" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="DIEM_NGHE" ColumnName="DIEM_NGHE" />
+          <ScalarProperty Name="DIEM_NOI" ColumnName="DIEM_NOI" />
+          <ScalarProperty Name="DIEM_DOC" ColumnName="DIEM_DOC" />
+          <ScalarProperty Name="DIEM_VIET" ColumnName="DIEM_VIET" />
+          <ScalarProperty Name="DIEM_TONG" ColumnName="DIEM_TONG" />
+          <ScalarProperty Name="CAP_DO_DANH_GIA" ColumnName="CAP_DO_DANH_GIA" />
+          <ScalarProperty Name="NGAY_TEST" ColumnName="NGAY_TEST" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TIEN_DO_HOC_TAP">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.TIEN_DO_HOC_TAP">
+        <MappingFragment StoreEntitySet="TIEN_DO_HOC_TAP">
+          <ScalarProperty Name="ID_TD" ColumnName="ID_TD" />
+          <ScalarProperty Name="ID_DK" ColumnName="ID_DK" />
+          <ScalarProperty Name="ID_BH" ColumnName="ID_BH" />
+          <ScalarProperty Name="DA_XEM" ColumnName="DA_XEM" />
+          <ScalarProperty Name="THOI_GIAN_XEM" ColumnName="THOI_GIAN_XEM" />
+          <ScalarProperty Name="NGAY_XEM_GAN_NHAT" ColumnName="NGAY_XEM_GAN_NHAT" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="THAM_GIA_LOP_HOC">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.THAM_GIA_LOP_HOC">
+        <MappingFragment StoreEntitySet="THAM_GIA_LOP_HOC">
+          <ScalarProperty Name="ID_THAM_GIA" ColumnName="ID_THAM_GIA" />
+          <ScalarProperty Name="ID_LOP" ColumnName="ID_LOP" />
+          <ScalarProperty Name="ID_HV" ColumnName="ID_HV" />
+          <ScalarProperty Name="THOI_GIAN_THAM_GIA" ColumnName="THOI_GIAN_THAM_GIA" />
+          <ScalarProperty Name="THOI_GIAN_THOAT" ColumnName="THOI_GIAN_THOAT" />
+          <ScalarProperty Name="TRANG_THAI_THAM_GIA" ColumnName="TRANG_THAI_THAM_GIA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="THANH_TOAN">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.THANH_TOAN">
+        <MappingFragment StoreEntitySet="THANH_TOAN">
+          <ScalarProperty Name="ID_TT" ColumnName="ID_TT" />
+          <ScalarProperty Name="ID_DH" ColumnName="ID_DH" />
+          <ScalarProperty Name="MA_GD" ColumnName="MA_GD" />
+          <ScalarProperty Name="SO_TIEN" ColumnName="SO_TIEN" />
+          <ScalarProperty Name="PHUONG_THUC" ColumnName="PHUONG_THUC" />
+          <ScalarProperty Name="TRANG_THAI" ColumnName="TRANG_THAI" />
+          <ScalarProperty Name="NGAY_TT" ColumnName="NGAY_TT" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="THONG_BAO">
+      <EntityTypeMapping TypeName="DB_Enlish_WebModel.THONG_BAO">
+        <MappingFragment StoreEntitySet="THONG_BAO">
+          <ScalarProperty Name="ID_TB" ColumnName="ID_TB" />
+          <ScalarProperty Name="ID_NGUOI_NHAN" ColumnName="ID_NGUOI_NHAN" />
+          <ScalarProperty Name="LOAI_NGUOI_NHAN" ColumnName="LOAI_NGUOI_NHAN" />
+          <ScalarProperty Name="TIEU_DE" ColumnName="TIEU_DE" />
+          <ScalarProperty Name="NOI_DUNG" ColumnName="NOI_DUNG" />
+          <ScalarProperty Name="LOAI_THONG_BAO" ColumnName="LOAI_THONG_BAO" />
+          <ScalarProperty Name="LINK_LIEN_KET" ColumnName="LINK_LIEN_KET" />
+          <ScalarProperty Name="DA_DOC" ColumnName="DA_DOC" />
+          <ScalarProperty Name="NGAY_GUI" ColumnName="NGAY_GUI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

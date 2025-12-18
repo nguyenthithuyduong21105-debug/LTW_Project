@@ -1,0 +1,784 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\shared\\_homelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\shared\\_homelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\shared\\_courselayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\shared\\_courselayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\account\\mycourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\account\\mycourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\course\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\course\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|d:\\huit\\ltw_demo_project\\learnenglish_web\\learnenglish_web\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\coursedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\coursedetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\landing\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\landing\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\landing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\landing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\myteachercourse\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\myteachercourse\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\myteachercourse\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\myteachercourse\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\myteachercourse\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\myteachercourse\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\createcoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\createcoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\mycoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\mycoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\course\\checkoutcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\course\\checkoutcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\order\\paymentcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\order\\paymentcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\order\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\order\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\controllers\\courecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\courecategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\controllers\\landingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\landingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\courecategory\\_timkiemnc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\courecategory\\_timkiemnc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\order\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\order\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\editprofilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\editprofilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\course\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\course\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\models\\userprofilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\models\\userprofilevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\content\\css\\courselayout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\content\\css\\courselayout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\courecategory\\_danhmuctl.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\courecategory\\_danhmuctl.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\views\\courecategory\\_danhmuc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\views\\courecategory\\_danhmuc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\content\\css\\homeindex.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\content\\css\\homeindex.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\content\\css\\homelayout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\content\\css\\homelayout.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\learnenglish_web\\content\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0D579C56-C81B-4AEA-9F89-933F963F5F6F}|LearnEnglish_Web\\LearnEnglish_Web.csproj|solutionrelative:learnenglish_web\\content\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T14:13:01.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyCourses.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Account\\MyCourses.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Account\\MyCourses.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Account\\MyCourses.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Account\\MyCourses.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T08:32:32.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_HomeLayout.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Shared\\_HomeLayout.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Shared\\_HomeLayout.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Shared\\_HomeLayout.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Shared\\_HomeLayout.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T14:15:37.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_CourseLayout.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Shared\\_CourseLayout.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Shared\\_CourseLayout.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Shared\\_CourseLayout.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Shared\\_CourseLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T02:28:53.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\Create.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Course\\Create.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\Create.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Course\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T16:10:26.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Course\\Index.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:46:16.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\Details.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Course\\Details.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\Details.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Course\\Details.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T02:10:25.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Landing\\Register.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Landing\\Register.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Landing\\Register.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Landing\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:59:39.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAC8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T09:51:43.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseDetailViewModel.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\CourseDetailViewModel.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\CourseDetailViewModel.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\CourseDetailViewModel.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\CourseDetailViewModel.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:27:57.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwv0YAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:37:17.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Landing\\Index.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Landing\\Index.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Landing\\Index.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Landing\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T02:10:47.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAjwCcBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:50:59.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\MyTeacherCourse\\Index.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\MyTeacherCourse\\Index.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\MyTeacherCourse\\Index.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\MyTeacherCourse\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T16:22:20.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\MyTeacherCourse\\Details.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\MyTeacherCourse\\Details.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\MyTeacherCourse\\Details.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\MyTeacherCourse\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T16:23:14.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\MyTeacherCourse\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\MyTeacherCourse\\Edit.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\MyTeacherCourse\\Edit.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\MyTeacherCourse\\Edit.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T16:23:46.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyCourseVM.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\MyCourseVM.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\MyCourseVM.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\MyCourseVM.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\MyCourseVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:31:24.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\CartController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwC4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:58:58.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateCourseVM.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\CreateCourseVM.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\CreateCourseVM.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\CreateCourseVM.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\CreateCourseVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:07:35.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\RegisterViewModel.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T03:27:51.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CheckoutCart.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\CheckoutCart.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Course\\CheckoutCart.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\CheckoutCart.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Course\\CheckoutCart.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T02:07:22.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PaymentCart.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Order\\PaymentCart.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Order\\PaymentCart.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Order\\PaymentCart.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Order\\PaymentCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T02:09:08.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Order\\Payment.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Order\\Payment.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Order\\Payment.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Order\\Payment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T07:48:13.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CoureCategoryController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\CoureCategoryController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\CoureCategoryController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\CoureCategoryController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\CoureCategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:11:26.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LandingController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\LandingController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\LandingController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\LandingController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\LandingController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwDIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:58:49.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:58:54.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\GioHang.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\GioHang.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:59:48.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:01:01.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Model1.edmx",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Model1.edmx",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Model1.edmx",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Model1.edmx",
+              "RelativeToolTip": "LearnEnglish_Web\\Model1.edmx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-17T13:54:34.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_TimKiemNC.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\CoureCategory\\_TimKiemNC.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\CoureCategory\\_TimKiemNC.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\CoureCategory\\_TimKiemNC.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\CoureCategory\\_TimKiemNC.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:08:54.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:57:34.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Account\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Account\\EditProfile.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Account\\EditProfile.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Account\\EditProfile.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T07:08:38.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:20:59.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T07:10:39.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Order\\Success.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Order\\Success.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Order\\Success.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Order\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T08:12:38.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EditProfileVM.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\EditProfileVM.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\EditProfileVM.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\EditProfileVM.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\EditProfileVM.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:01:56.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\About.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\Course\\About.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\Course\\About.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\Course\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:31:31.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CheckoutViewModel.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\CheckoutViewModel.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\CheckoutViewModel.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\CheckoutViewModel.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\CheckoutViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:23:42.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserProfileVM.cs",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\UserProfileVM.cs",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Models\\UserProfileVM.cs",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Models\\UserProfileVM.cs",
+              "RelativeToolTip": "LearnEnglish_Web\\Models\\UserProfileVM.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T07:05:33.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CourseLayout.css",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\CourseLayout.css",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Content\\css\\CourseLayout.css",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\CourseLayout.css",
+              "RelativeToolTip": "LearnEnglish_Web\\Content\\css\\CourseLayout.css",
+              "ViewState": "AgIAAEYBAAAAAAAAAAAQwGcBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T06:03:59.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_DanhMuc.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\CoureCategory\\_DanhMuc.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\CoureCategory\\_DanhMuc.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\CoureCategory\\_DanhMuc.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\CoureCategory\\_DanhMuc.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:08:04.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "_DanhMucTL.cshtml",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\CoureCategory\\_DanhMucTL.cshtml",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Views\\CoureCategory\\_DanhMucTL.cshtml",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Views\\CoureCategory\\_DanhMucTL.cshtml",
+              "RelativeToolTip": "LearnEnglish_Web\\Views\\CoureCategory\\_DanhMucTL.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:08:07.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HomeIndex.css",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\HomeIndex.css",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Content\\css\\HomeIndex.css",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\HomeIndex.css",
+              "RelativeToolTip": "LearnEnglish_Web\\Content\\css\\HomeIndex.css",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T05:49:42.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HomeLayout.css",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\HomeLayout.css",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Content\\css\\HomeLayout.css",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\HomeLayout.css",
+              "RelativeToolTip": "LearnEnglish_Web\\Content\\css\\HomeLayout.css",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T05:57:26.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\site.css",
+              "RelativeDocumentMoniker": "LearnEnglish_Web\\Content\\css\\site.css",
+              "ToolTip": "D:\\HUIT\\LTW_DEMO_PROJECT\\LearnEnglish_Web\\LearnEnglish_Web\\Content\\css\\site.css",
+              "RelativeToolTip": "LearnEnglish_Web\\Content\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T05:57:24.636Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+﻿@model LearnEnglish_Web.Models.CourseDetailViewModel
+@{
+    var relatedCourses = ViewBag.RelatedCourses as List<LearnEnglish_Web.Models.HomeCourseViewModel>;
+    ViewBag.Title = Model.CourseName;
+    Layout = "~/Views/Shared/_CourseLayout.cshtml";
+}
+
+<div class="course-detail-page pt-4">
+
+    <div class="container mb-3">
+        <a href="javascript:history.back()"
+           class="text-decoration-none text-muted d-inline-flex align-items-center back-link-minimal">
+            <i class="fas fa-arrow-left me-2"></i> Quay lại Danh sách
+        </a>
+    </div>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger container">
+            @TempData["Error"]
+        </div>
+    }
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success container">
+            @TempData["Success"]
+        </div>
+    }
+
+    <div class="course-header-hero py-5 mb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-5 mb-4 mb-md-0">
+                    <div class="image-wrapper shadow-lg rounded-3 overflow-hidden">
+                        <img src="@(
+        string.IsNullOrEmpty(Model.Thumbnail)
+        ? Url.Content("~/Content/images/no-image.png")
+        : Url.Content("~/Content/images/courses/" + Model.Thumbnail)
+    )"
+                             class="img-fluid course-thumbnail-hero"
+                             alt="@Model.CourseName" />
+                    </div>
+
+
+                </div>
+
+                <div class="col-lg-8 col-md-7">
+                    <span class="badge bg-secondary mb-2 fw-normal course-badge">
+                        <i class="fas fa-layer-group me-1"></i> @Model.CategoryName
+                    </span>
+                    <span class="badge bg-primary mb-2 fw-normal course-badge">
+                        <i class="fas fa-signal me-1"></i> @Model.LevelName
+                    </span>
+
+                    <h1 class="fw-bolder mb-3 display-5 course-title-hero">
+                        @Model.CourseName
+                    </h1>
+
+                    <p class="lead text-muted description-hero">
+                        @Model.Description
+                    </p>
+
+                    <div class="card course-stats-block p-3 p-md-4 mb-4 border-0 shadow-sm">
+                        <div class="row text-center">
+
+                            <div class="col-4 border-end">
+                                <i class="fas fa-chalkboard-teacher fa-2x mb-2 text-primary"></i>
+                                <div class="fw-bold fs-6 text-dark">@Model.TeacherName</div>
+                                <div class="small text-muted text-uppercase mt-1">Giảng viên</div>
+                            </div>
+
+                            <div class="col-4 border-end">
+                                <i class="fas fa-users fa-2x mb-2 text-secondary"></i>
+                                <div class="fw-bolder fs-5 text-dark">@Model.TotalStudents</div>
+                                <div class="small text-muted text-uppercase mt-1">Học viên</div>
+                            </div>
+
+                            <div class="col-4">
+                                <i class="fas fa-clock fa-2x mb-2 text-primary"></i>
+                                <div class="fw-bolder fs-5 text-dark">@Model.Duration giờ</div>
+                                <div class="small text-muted text-uppercase mt-1">Thời lượng</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+
+                        <!-- GIÁ -->
+                        <div class="course-price-hero">
+                            @if (Model.DiscountPrice.HasValue)
+                            {
+                                <div class="text-muted text-decoration-line-through small">
+                                    @Model.Price.ToString("N0") đ
+                                </div>
+                                <div class="fs-2 fw-bold text-danger">
+                                    @Model.DiscountPrice.Value.ToString("N0") đ
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="fs-2 fw-bold text-success">
+                                    @Model.Price.ToString("N0") đ
+                                </div>
+                            }
+                        </div>
+
+                        <!-- NÚT -->
+                        @if (ViewBag.IsEnrolled == true)
+                        {
+                            <button class="btn btn-secondary btn-lg px-4" disabled>
+                                <i class="fas fa-check-circle me-2"></i> Đã đăng ký
+                            </button>
+                        }
+                        else
+                        {
+                            <a href="@Url.Action("Checkout", "Course", new { courseId = Model.CourseID })"
+                               class="btn btn-primary btn-lg px-4">
+                                <i class="fas fa-shopping-cart me-2"></i> Đăng ký ngay
+                            </a>
+
+                            <a href="@Url.Action("ThemGioHang", "Cart", new { MaKH = Model.CourseID , url=Request.Url.ToString()})"
+                               class="btn btn-outline-primary btn-lg px-4">
+                                <i class="fas fa-cart-plus me-2"></i> Thêm vào giỏ
+                            </a>
+                        }
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container course-content-section">
+
+        <ul class="nav nav-pills course-tabs mb-4" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#lessons" type="button">
+                    <i class="fas fa-book-open me-2"></i> Dàn bài (@Model.TotalLessons bài)
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tests" type="button">
+                    <i class="fas fa-file-invoice me-2"></i> Bài kiểm tra
+                </button>
+            </li>
+        </ul>
+
+
+        <div class="tab-content">
+            <div class="tab-pane fade show active" id="lessons">
+                <div class="accordion accordion-flush course-lesson-accordion" id="lessonAccordion">
+
+                    @if (Model.Lessons != null && Model.Lessons.Any())
+                    {
+                        int i = 1;
+                        foreach (var lesson in Model.Lessons)
+                        {
+                            <div class="accordion-item course-lesson-item">
+                                <h2 class="accordion-header" id="heading-@i">
+                                    <button class="accordion-button collapsed"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#collapse-@i">
+
+                                        <span class="me-3 fw-bold text-primary">Bài @i</span>
+                                        <span class="lesson-title-text">@lesson.LessonTitle</span>
+
+                                        <span class="ms-auto text-muted small lesson-time">
+                                            <i class="far fa-clock me-1"></i> @lesson.Duration phút
+                                        </span>
+                                    </button>
+                                </h2>
+
+                                <div id="collapse-@i" class="accordion-collapse collapse" data-bs-parent="#lessonAccordion">
+                                    <div class="accordion-body lesson-detail-body">
+                                        @if (!string.IsNullOrEmpty(lesson.VideoURL))
+                                        {
+                                            <a href="@lesson.VideoURL" target="_blank"
+                                               class="btn btn-sm btn-outline-secondary mt-2 video-link">
+                                                <i class="fas fa-video me-1"></i> Xem video minh họa
+                                            </a>
+                                        }
+                                    </div>
+                                </div>
+                            </div>
+                            i++;
+                        }
+                    }
+                    else
+                    {
+                        <p class="text-muted p-3">Chưa có bài học trong khóa này.</p>
+                    }
+
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="tests">
+                @if (Model.Tests != null && Model.Tests.Any())
+                {
+                    <div class="card p-0 course-test-card">
+                        <table class="table table-hover mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th><i class="fas fa-check-circle me-1"></i> Tên bài kiểm tra</th>
+                                    <th><i class="fas fa-question me-1"></i> Số câu</th>
+                                    <th><i class="far fa-clock me-1"></i> Thời gian</th>
+                                    <th><i class="fas fa-trophy me-1"></i> Điểm đạt</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var test in Model.Tests)
+                                {
+                                    <tr>
+                                        <td class="fw-bold">@test.TestName</td>
+                                        <td>@test.TotalQuestions</td>
+                                        <td>@test.Duration phút</td>
+                                        <td>@test.PassingScore</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted">Khóa học này chưa có bài kiểm tra chính thức.</p>
+                }
+            </div>
+        </div>
+
+    </div>
+
+    @if (ViewBag.RelatedCourses != null && ViewBag.RelatedCourses.Count > 0)
+    {
+        <div class="container py-5 related-courses-section">
+            <h4 class="fw-bold mb-4 border-bottom pb-2">
+                <i class="fas fa-th-large me-2 text-secondary"></i> Khóa học tương tự
+            </h4>
+
+            <div class="row g-4">
+                @foreach (var item in relatedCourses.Take(4)) /* Chỉ lấy 4 khóa liên quan */
+                {
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="card course-card-item h-100 shadow-sm border-0">
+
+                            <div class="course-thumbnail-wrapper">
+                                <img src="@(
+        string.IsNullOrEmpty(item.Thumbnail)
+            ? Url.Content("~/Content/images/no-image.png")
+            : Url.Content("~/Content/images/courses/" + item.Thumbnail)
+    )"
+                                     class="card-img-top course-thumbnail"
+                                     alt="@item.CourseName" />
+                            </div>
+
+
+
+                            <div class="card-body d-flex flex-column">
+                                <h6 class="card-title fw-bold text-dark mb-1">
+                                    @item.CourseName
+                                </h6>
+
+                                <p class="small text-muted mb-3 flex-grow-1">
+                                    <i class="fas fa-user-graduate me-1"></i> @item.TotalStudents học viên
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <div class="fw-bold">
+                                        @if (item.DiscountPrice.HasValue)
+                                        {
+                                            <span class="text-decoration-line-through text-muted small">@item.Price.ToString("N0") đ</span>
+                                            <span class="ms-1 text-danger">@item.DiscountPrice.Value.ToString("N0") đ</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-success">@item.Price.ToString("N0") đ</span>
+                                        }
+                                    </div>
+                                    <a href="/Course/Details/@item.CourseID"
+                                       class="btn btn-sm btn-outline-primary btn-details-minimal">
+                                        Xem
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+</div>

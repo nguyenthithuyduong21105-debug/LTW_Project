@@ -1,0 +1,370 @@
+﻿/* Sử dụng các biến màu đã định nghĩa trong HomeLayout.css */
+/* Primary: #2563eb; Secondary: #7c3aed; Text: #1e293b */
+
+
+/* === MAIN CONTENT LAYOUT === */
+/* Cần làm cho nội dung chính có một chút không gian xung quanh */
+.site-main {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+/* === COURSE SIDEBAR (Danh mục Khóa học) === */
+.course-sidebar {
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden; /* Đảm bảo nội dung không tràn ra ngoài border radius */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+    .course-sidebar .card-header {
+        background: linear-gradient(90deg, #2563eb, #7c3aed); /* Gradient Primary */
+        border-bottom: none;
+        border-radius: 8px 8px 0 0;
+        padding: 15px;
+    }
+
+/* Áp dụng styling cho các link danh mục bên trong Partial View _DanhMuc */
+/* Giả định _DanhMuc sử dụng list (ul/li) hoặc list-group của Bootstrap */
+
+/* Ví dụ nếu _DanhMuc dùng ul.list-group */
+.course-category-list .list-group-item {
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    color: #1e293b;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    padding: 12px 15px;
+}
+
+    .course-category-list .list-group-item:hover {
+        background-color: #f0f4f8; /* Nền xám nhạt khi hover */
+        color: #2563eb; /* Chữ màu Primary khi hover */
+        transform: translateX(3px);
+    }
+
+    .course-category-list .list-group-item.active {
+        background-color: #2563eb;
+        color: #ffffff;
+        font-weight: 600;
+        border-left: 4px solid #ffc107; /* Gạch chân vàng nổi bật */
+    }
+
+/* === RENDER BODY (Nội dung chính) === */
+/* Đảm bảo nội dung chính có thể dễ dàng hiển thị grid/cards */
+/* Không cần thêm CSS ở đây trừ khi có yêu cầu cụ thể */
+/* === 1. SIDEBAR STRUCTURE & HEADER (Minimal Style) === */
+
+/* Loại bỏ shadow và bo tròn nhẹ để trông sắc nét hơn */
+.course-sidebar.minimal-style {
+    border-radius: 4px;
+    border: 1px solid #e0e0e0;
+    box-shadow: none;
+}
+
+/* Header style - Nền trắng, chữ đậm */
+.sidebar-header-minimal {
+    background-color: #f7f7f7;
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #333;
+    font-weight: 600 !important;
+}
+
+/* === 2. CATEGORY LIST STYLING === */
+
+/* Bỏ viền của list-group-flush */
+.category-list-minimal {
+    border: none;
+}
+
+.category-item-minimal {
+    border: none !important;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 15px;
+}
+
+    .category-item-minimal:hover {
+        background-color: #f5f5f5; /* Nền xám nhạt khi hover */
+    }
+
+    /* Mục ACTIVE (Màu nền vàng nhạt, chữ đậm) */
+    .category-item-minimal.active {
+        background-color: #ffecc6; /* Màu nền vàng nhạt/cam nhạt */
+        border-left: 3px solid #ffc107; /* Gạch vàng nổi bật */
+        color: #333; /* Chữ đậm */
+    }
+        /* Đảm bảo link bên trong mục active có màu chữ phù hợp */
+        .category-item-minimal.active a {
+            color: #333 !important;
+        }
+
+        .category-item-minimal.active .badge {
+            color: #ffc107 !important; /* Số lượng màu vàng nổi bật */
+            font-weight: 700;
+        }
+
+    /* Link mặc định */
+    .category-item-minimal a {
+        color: #555;
+    }
+
+    /* Icon */
+    .category-item-minimal i {
+        color: #7c3aed; /* Màu tím secondary */
+        width: 20px;
+    }
+
+
+/* === 3. SEARCH FORM STYLING === */
+
+.search-form-minimal .form-control,
+.search-form-minimal .form-select {
+    border-radius: 4px;
+    border-color: #ddd;
+}
+
+    .search-form-minimal .form-control:focus,
+    .search-form-minimal .form-select:focus {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 0.25rem rgba(37, 99, 235, 0.25); /* Primary Blue shadow */
+    }
+
+/* Checkbox Styling */
+.search-form-minimal .form-check-input:checked {
+    background-color: #2563eb; /* Màu Primary */
+    border-color: #2563eb;
+}
+
+/* Nút Tìm kiếm */
+.btn-search-minimal {
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+/* Nút Xóa */
+.btn-clear-minimal {
+    border-radius: 4px;
+    color: #555;
+    border-color: #ccc;
+    transition: all 0.2s;
+}
+
+    .btn-clear-minimal:hover {
+        background-color: #f5f5f5;
+        color: #333;
+        border-color: #aaa;
+    }
+
+/* Màu sắc đã đồng bộ: Primary: #2563eb, Secondary: #7c3aed, Warning: #ffc107 */
+
+/* === 1. TIEU DE TRANG === */
+.page-title-header {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+/* === 2. COURSE CARD STYLING === */
+
+.course-card-item {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Cần thiết để ảnh không tràn ra ngoài border-radius */
+    border: 1px solid #f0f0f0;
+}
+
+    .course-card-item:hover {
+        transform: translateY(-5px); /* Nổi lên nhẹ */
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Shadow đậm hơn */
+        border-color: #2563eb; /* Viền màu primary khi hover */
+    }
+
+/* Ảnh đại diện */
+.course-thumbnail-wrapper {
+    position: relative;
+    height: 180px; /* Chiều cao cố định, gọn gàng hơn 220px */
+    overflow: hidden;
+}
+
+.course-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.course-card-item:hover .course-thumbnail {
+    transform: scale(1.05); /* Zoom nhẹ khi hover */
+}
+
+/* Level Badge */
+.course-level-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #7c3aed !important; /* Dùng màu Secondary */
+    padding: 6px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+/* Tiêu đề khóa học */
+.course-title {
+    color: #1e293b !important; /* Đảm bảo màu chữ đậm */
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+/* Nút Chi tiết */
+.btn-details-minimal {
+    border-radius: 20px;
+    border: 1px solid #2563eb !important;
+    color: #2563eb !important;
+    padding: 5px 15px;
+    transition: all 0.2s ease;
+}
+
+    .btn-details-minimal:hover {
+        background-color: #2563eb !important;
+        color: #ffffff !important;
+    }
+
+/* Thống kê khóa học (Iconized stats) */
+.course-stats {
+    font-size: 0.85rem;
+}
+/* === 1. COURSE DETAIL HERO SECTION === */
+
+/* Container Hero */
+.course-header-hero {
+    background-color: #f7f9fc; /* Nền xám nhạt */
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.course-title-hero {
+    color: #1e293b;
+    font-size: 2.5rem; /* Tiêu đề lớn và nổi bật */
+}
+
+.description-hero {
+    font-size: 1.15rem;
+    color: #475569;
+}
+
+/* Ảnh */
+.image-wrapper {
+    height: 300px; /* Chiều cao cố định cho ảnh */
+}
+
+.course-thumbnail-hero {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Stats Bar */
+.course-stats-bar {
+    padding: 10px 0;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    font-weight: 500;
+}
+
+/* Nút Đăng ký */
+.btn-register-hero {
+    font-size: 1.25rem;
+    padding: 12px 30px;
+    border-radius: 8px;
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+/* Back Link */
+.back-link-minimal {
+    font-size: 0.9rem;
+    color: #64748b !important;
+}
+
+/* === 2. TABS & ACCORDION (Dàn bài) === */
+
+/* Custom Tabs (Sử dụng nav-pills để hiện đại hơn) */
+.course-tabs .nav-link {
+    color: #64748b;
+    font-weight: 600;
+    border-radius: 8px;
+    margin-right: 10px;
+    transition: all 0.2s;
+}
+
+    .course-tabs .nav-link.active {
+        background-color: #7c3aed !important; /* Màu Secondary cho Active Tab */
+        color: #ffffff !important;
+    }
+
+/* Accordion Lessons */
+.course-lesson-accordion {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.course-lesson-item .accordion-button {
+    font-weight: 500;
+    color: #1e293b;
+    padding: 15px 20px;
+}
+
+    .course-lesson-item .accordion-button:not(.collapsed) {
+        color: #2563eb; /* Màu Primary khi mở */
+        background-color: #f0f4f8; /* Nền xanh nhạt khi mở */
+        box-shadow: none;
+    }
+
+.lesson-title-text {
+    flex-grow: 1; /* Đẩy thời gian ra cuối */
+    margin-right: 15px;
+}
+
+.lesson-detail-body {
+    background-color: #ffffff;
+    border-left: 3px solid #7c3aed; /* Gạch tím nhỏ */
+    padding: 20px 25px;
+}
+
+/* === 3. RELATED COURSES === */
+/* Tái sử dụng CSS từ Index: .course-card-item, .course-thumbnail-wrapper, .btn-details-minimal... */
+
+.related-courses-section h4 {
+    border-color: #e0e0e0 !important;
+}
+
+/* === COURSE STATS BLOCK STYLING === */
+
+.course-stats-block {
+    background-color: #ffffff; /* Đảm bảo nền trắng */
+    border-radius: 12px !important;
+    /* Dùng shadow nhẹ để khối này tách biệt với Hero Section */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+    /* Các Icon */
+    .course-stats-block .fa-2x {
+        /* Đảm bảo icon có kích thước phù hợp */
+        font-size: 1.8rem;
+    }
+
+    /* Tinh chỉnh cột chia */
+    .course-stats-block .col-4 {
+        /* Đảm bảo đường viền ngăn cách mảnh và nhẹ nhàng */
+        border-color: #f0f0f0 !important;
+    }
+
+    /* Tiêu đề nhỏ (Label) */
+    .course-stats-block .text-uppercase {
+        font-size: 0.75rem !important;
+        letter-spacing: 0.5px;
+    }

@@ -1,0 +1,83 @@
+﻿/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background toàn trang */
+.landing-bg {
+    background: url('../imgs/panner.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(5px);
+}
+
+    .navbar .logo {
+        font-size: 28px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .navbar .menu li {
+        display: inline-block;
+        margin-left: 20px;
+    }
+
+        .navbar .menu li a {
+            color: white;
+            font-size: 18px;
+            text-decoration: none;
+        }
+
+/* MAIN CONTENT (Login/Register zone) */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    background: rgba(0,0,0,0.4);
+}
+.login-box {
+    width: 350px;
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+}
+
+    .login-box input,
+    .login-box button {
+        width: 100%;
+        margin-top: 12px;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+    }
+
+    .login-box button {
+        background-color: #3498db;
+        color: white;
+        cursor: pointer;
+    }
